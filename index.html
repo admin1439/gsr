@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GSR Technological Services</title>
+
+  <link rel="stylesheet" href="templates/css/style.css" />
+  <script src="templates/js/script.js" defer></script>
+</head>
+
+<body>
+  <div class="content">
+    <!-- ========= Header ========= -->
+    <header class="content-header">
+      <div class="logo">
+        <a href="index.html">
+          <img src="../logo.png" alt="Logo Loading">
+          <span><i class="fas fa-graduation-cap"></i> GSR TechnoLogicals</span>
+        </a>
+        <div class="menu-toggle">☰</div>
+      </div>
+
+      
+      <nav id="navbar" class="navbar">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="Signup/Login.html"><button>Sign In</button></a></li>
+          <li><a href="Signup/Signup.html"><button>Sign Up</button></a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ========= Body ========= -->
+    <div class="content-body">
+      <main id="content"></main>
+
+      <!-- ===== About Section ===== -->
+      <section id="about" class="content-section about-section">
+        <div class="section-image">
+          <img src="../assets/home_edited.jpg" alt="GSR banner" />
+        </div>
+        <div class="section-body">
+          <h2>GSR Technological Services</h2>
+          <p>Be with Us to Skill Up your Career.</p>
+        </div>
+      </section>
+
+      <!-- ===== Services Section ===== -->
+      <section id="services" class="content-section service-section">
+        <nav id="options">
+          <a href="templates/frontend.html" class="box" onclick="loadPage('templates/frontend.html'); return false;"><h3>Frontend Development</h3></a>
+          <a href="templates/program.html" class="box" onclick="loadPage('templates/program.html'); return false;"><h3>Programming Languages</h3></a>
+          <a href="templates/database.html" class="box" onclick="loadPage('templates/database.html'); return false;"><h3>Database Management</h3></a>
+          <a href="templates/fullstack.html" class="box" onclick="loadPage('templates/fullstack.html'); return false;"><h3>Full Stack Development</h3></a>
+          <a href="templates/devops.html" class="box" onclick="loadPage('templates/devops.html'); return false;"><h3>DevOps</h3></a>
+          <a href="templates/cloud.html" class="box" onclick="loadPage('templates/cloud.html'); return false;"><h3>Cloud Computing</h3></a>
+          <a href="templates/cybersecurity.html" class="box" onclick="loadPage('templates/cybersecurity.html'); return false;"><h3>Cybersecurity</h3></a>
+          <a href="templates/ai.html" class="box" onclick="loadPage('templates/ai.html'); return false;"><h3>AI & Machine Learning</h3></a>
+          <a href="templates/mobile.html" class="box" onclick="loadPage('templates/mobile.html'); return false;"><h3>Mobile App Development</h3></a>
+          <a href="templates/datascience.html" class="box" onclick="loadPage('templates/datascience.html'); return false;"><h3>Data Science & Analytics</h3></a>
+          <a href="templates/uiux.html" class="box" onclick="loadPage('templates/uiux.html'); return false;"><h3>UI/UX Design</h3></a>
+          <a href="templates/agile.html" class="box" onclick="loadPage('templates/agile.html'); return false;"><h3>Agile & Project Management</h3></a>
+          <a href="templates/softskills.html" class="box" onclick="loadPage('templates/softskills.html'); return false;"><h3>Soft Skills & Communication</h3></a>
+        </nav>
+      </section>
+
+      <!-- ===== Why Us Section ===== -->
+      <section id="why-us" class="content-section why-choose-us">
+        <div class="section-body">
+          <h2>Why Choose GSR Technological Services?</h2>
+          <ul class="why-us-points">
+            <li>Trusted by 100+ students & professionals</li>
+            <li>Real‑time project experience with expert mentors</li>
+            <li>Flexible learning — online & offline modes</li>
+            <li>Career support: resume, mock interviews & placements</li>
+            <li>Affordable pricing with installment options</li>
+            <li>Certified training programs</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===== Contact Section ===== -->
+      <section id="contact" class="content-section">
+        <div class="section-body">
+          <h2>Contact Us</h2>
+          <p>Ready to bring your skills or business to the next level? <strong>We reply within 24 hours.</strong></p>
+
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="fullname">Full Name</label>
+              <input type="text" id="fullname" name="fullname" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Mail</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required />
+            </div>
+            <div class="form-group">
+              <label for="course">Interested Course</label>
+              <select id="course" name="course" required>
+                <option value="">-- Select a Course --</option>
+                <option>Frontend Development</option>
+                <option>Programming Languages</option>
+                <option>Database Management</option>
+                <option>Full Stack Development</option>
+                <option>DevOps</option>
+                <option>Cloud Computing</option>
+                <option>Cybersecurity</option>
+                <option>AI & Machine Learning</option>
+                <option>Mobile App Development</option>
+                <option>Data Science & Analytics</option>
+                <option>UI/UX Design</option>
+                <option>Agile & Project Management</option>
+                <option>Soft Skills & Communication</option>
+              </select>
+            </div>
+            <button type="submit">Submit</button>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <!-- ========= Footer ========= -->
+    <footer>
+      <div class="box-container">
+        <div class="box">
+          <h3>Explore</h3>
+          <a href="#">Home</a><a href="#">About</a>
+          <a href="#">Programming Languages</a><a href="#">Frontend Development</a>
+          <a href="#">Database Management</a><a href="#">Full Stack Development</a>
+          <a href="#">DevOps</a>
+        </div>
+        <div class="box">
+          <h3>Categories</h3>
+          <a href="#">Web Design</a><a href="#">UI / UX Design</a>
+          <a href="#">Java</a><a href="#">Python</a><a href="#">C</a><a href="#">SQL</a>
+        </div>
+        <div class="box">
+          <h3>Quick Links</h3>
+          <a href="#">Sign In</a><a href="#">Feedback Form</a>
+          <a href="#">Support</a><a href="#">Certificates</a><a href="#">Updates</a>
+        </div>
+        <div class="box">
+          <h3>Follow Us</h3>
+          <a href="#">Facebook</a><a href="#">LinkedIn</a><a href="#">Instagram</a>
+        </div>
+      </div>
+
+      <div class="content-highlights">
+        ✨ <strong>Join 100+ learners</strong> • 📜 <strong>ISO Certified</strong> • 💼 <strong>Career Support</strong>
+      </div>
+
+      <div class="content-footer">
+        <p>&copy; 2025 GSR Technological Services | Crafted with ❤️ for future tech innovators.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

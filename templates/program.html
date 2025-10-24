@@ -1,0 +1,577 @@
+<div class="content-body">
+  <section class="content-section programming-section two-column-layout">
+    <!-- Left: Tabs -->
+    <div class="tabs-list">
+      <button class="tab-btn active" onclick="showTabContent('overview')">Overview</button>
+      <button class="tab-btn" onclick="showTabContent('technologies')">Key Technologies</button>
+      <button class="tab-btn" onclick="showTabContent('core-skills')">Core Skills</button>
+      <button class="tab-btn" onclick="showTabContent('career')">Career Opportunities</button>
+    </div>
+
+    <!-- Right: Tab Content -->
+    <div class="tab-contents">
+      <!-- Overview -->
+      <div id="overview" class="tab-content active">
+        <h3>Programming Overview</h3>
+        <p>
+          Programming is the process of writing instructions for computers to perform specific tasks. It involves using languages such as C, C++, Java, and Python to create software, websites, games, and applications. 
+        </p>
+        <p>Programming requires understanding:</p>
+        <ul>
+          <li>Algorithms and problem-solving techniques</li>
+          <li>Data structures like arrays, lists, and trees</li>
+          <li>Syntax and semantics of programming languages</li>
+          <li>Debugging and testing code</li>
+        </ul>
+        <p>The goal is to create efficient, readable, and maintainable programs that solve real-world problems.</p>
+      </div>
+
+      <!-- Key Technologies -->
+      <div id="technologies" class="tab-content">
+        <h3 class="tab-heading">Key Technologies</h3>
+
+        <!-- Sub-tabs -->
+        <div class="sub-tabs">
+          <button class="sub-tab-btn active" onclick="showSubTab('c')">C</button>
+          <button class="sub-tab-btn" onclick="showSubTab('cpp')">C++</button>
+          <button class="sub-tab-btn" onclick="showSubTab('java')">Java</button>
+          <button class="sub-tab-btn" onclick="showSubTab('python')">Python</button>
+        </div>
+
+        <!-- Sub-tab contents -->
+        <div class="sub-tab-content-area">
+          <!-- C Language -->
+          <div id="c" class="sub-tab-content active">
+  <h4>C Programming Language</h4>
+
+  <h5>1. Introduction</h5>
+  <p>Developed by Dennis Ritchie at Bell Labs in 1972.</p>
+  <p>Procedural language – focuses on functions and procedures.</p>
+  <p>Ideal for system programming: OS, compilers, embedded systems.</p>
+  <p>Advantages: fast execution, low-level access, memory management control.</p>
+  <p>Applications: Linux kernel, embedded devices, game engines, database systems.</p>
+
+  <h5>2. Basic Syntax</h5>
+  <pre>
+#include &lt;stdio.h&gt;  // Header file for input/output
+
+int main() {            // Main function
+    printf("Hello, World!\n");
+    return 0;           // Exit status
+}
+  </pre>
+  <p>Comments:</p>
+  <ul>
+    <li>Single-line: <code>// This is a comment</code></li>
+    <li>Multi-line: <code>/* This is a comment */</code></li>
+  </ul>
+  <p>Semicolons (<code>;</code>) end statements. Whitespace is ignored by the compiler but improves readability.</p>
+
+  <h5>3. Data Types & Variables</h5>
+  <ul>
+    <li>Primitive types: <code>int</code>, <code>float</code>, <code>double</code>, <code>char</code></li>
+    <li>Constants: <code>const int MAX = 100;</code></li>
+    <li>Variables examples:
+      <pre>
+int age = 25;
+float salary = 5000.50;
+char grade = 'A';
+      </pre>
+    </li>
+  </ul>
+
+  <h5>4. Operators</h5>
+  <ul>
+    <li>Arithmetic: <code>+ - * / %</code></li>
+    <li>Relational: <code>== != > < >= <=</code></li>
+    <li>Logical: <code>&& || !</code></li>
+    <li>Assignment: <code>= += -= *= /= %=</code></li>
+  </ul>
+  <pre>
+int a = 10, b = 20;
+if(a &lt; b &amp;&amp; b &gt; 15) {
+    printf("Condition true\n");
+}
+  </pre>
+
+  <h5>5. Control Statements</h5>
+  <p>Decision Making:</p>
+  <pre>
+if (condition) { /* code */ }
+else { /* code */ }
+  </pre>
+  <p>Switch-case:</p>
+  <pre>
+switch(option) {
+  case 1: printf("One"); break;
+  case 2: printf("Two"); break;
+  default: printf("Other");
+}
+  </pre>
+  <p>Loops:</p>
+  <ul>
+    <li><code>for</code>: pre-determined iterations</li>
+    <li><code>while</code>: condition-checked loop</li>
+    <li><code>do-while</code>: executes at least once</li>
+  </ul>
+  <p>Jump statements: <code>break</code>, <code>continue</code>, <code>return</code></p>
+
+  <h5>6. Functions</h5>
+  <pre>
+int add(int x, int y) {
+    return x + y;
+}
+
+int result = add(5, 10);
+  </pre>
+  <p>Scope: local (inside function), global (outside all functions)</p>
+  <p>Recursion example:</p>
+  <pre>
+int factorial(int n) {
+    if(n == 0) return 1;
+    else return n * factorial(n-1);
+}
+  </pre>
+
+  <h5>7. Arrays & Strings</h5>
+  <pre>
+1D Array: int arr[5] = {1,2,3,4,5};
+2D Array: int matrix[2][3] = {{1,2,3},{4,5,6}};
+Strings: char name[20] = "Alice";
+  </pre>
+  <p>Useful functions: <code>strlen()</code>, <code>strcpy()</code>, <code>strcmp()</code>, <code>strcat()</code></p>
+
+  <h5>8. Pointers</h5>
+  <pre>
+int a = 10;
+int *p = &a;   // p stores address of a
+  </pre>
+  <p>Pointer arithmetic: <code>p++</code>, <code>p--</code></p>
+  <p>Pointers & arrays: <code>int arr[3] = {1,2,3}; int *ptr = arr;</code></p>
+  <p>Function with pointer: passing by reference</p>
+
+  <h5>9. Structures & Unions</h5>
+  <pre>
+struct Student {
+    int id;
+    char name[20];
+    float marks;
+};
+  </pre>
+  <p>Union: stores one value at a time, saves memory.</p>
+  <p>Nested structures: structure inside a structure.</p>
+
+  <h5>10. File Handling</h5>
+  <pre>
+Open file: fopen("file.txt","r");
+Close file: fclose(file);
+Read/Write: fscanf(), fprintf(), fread(), fwrite();
+  </pre>
+  <p>Example: reading a file line by line.</p>
+
+  <h5>11. Summary</h5>
+  <ul>
+    <li>Fast, memory-efficient, close to hardware.</li>
+    <li>Ideal for OS, embedded systems, game engines.</li>
+    <li>Foundation for learning C++ and other languages.</li>
+  </ul>
+</div>
+
+
+          <!-- C++ Language -->
+          <div id="cpp" class="sub-tab-content">
+  <h4>C++ Programming Language</h4>
+
+  <h5>1. Introduction</h5>
+  <p>Developed by Bjarne Stroustrup in 1983 as an extension of C.</p>
+  <p>Supports both procedural and object-oriented programming (OOP).</p>
+  <p>Features: classes, inheritance, polymorphism, templates, exception handling.</p>
+  <p>Applications: game development, GUI apps, system software, real-time simulation.</p>
+
+  <h5>2. Basic Syntax</h5>
+  <pre>
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "Hello, C++!" &lt;&lt; endl;
+    return 0;
+}
+  </pre>
+  <p><code>#include &lt;iostream&gt;</code> → input/output stream</p>
+  <p><code>cout</code> → prints to console</p>
+  <p><code>cin</code> → reads input</p>
+  <p><code>endl</code> → newline</p>
+
+  <h5>3. Data Types & Variables</h5>
+  <ul>
+    <li>Primitive types: <code>int</code>, <code>float</code>, <code>double</code>, <code>char</code>, <code>bool</code></li>
+    <li>Modifiers: <code>short</code>, <code>long</code>, <code>signed</code>, <code>unsigned</code></li>
+    <li>Variables examples:
+      <pre>
+int age = 25;
+double pi = 3.14159;
+char grade = 'A';
+bool status = true;
+      </pre>
+    </li>
+  </ul>
+
+  <h5>4. Operators</h5>
+  <ul>
+    <li>Arithmetic: <code>+ - * / %</code></li>
+    <li>Relational: <code>== != > < >= <=</code></li>
+    <li>Logical: <code>&& || !</code></li>
+    <li>Assignment: <code>= += -= *= /= %=</code></li>
+  </ul>
+
+  <h5>5. Control Statements</h5>
+  <p>Same as C: <code>if-else</code>, <code>switch</code>, loops (<code>for</code>, <code>while</code>, <code>do-while</code>)</p>
+  <pre>
+for(int i = 1; i &lt;= 5; i++) {
+    cout &lt;&lt; i &lt;&lt; " ";
+}
+  </pre>
+
+  <h5>6. Functions</h5>
+  <pre>
+int add(int x, int y) {
+    return x + y;
+}
+int main() {
+    cout &lt;&lt; add(5, 10);
+}
+  </pre>
+  <p>Supports function overloading: same function name with different parameters</p>
+  <p>Supports default arguments: <code>int multiply(int a, int b=2)</code></p>
+
+  <h5>7. Object-Oriented Concepts</h5>
+  <p>Class & Object:</p>
+  <pre>
+class Student {
+public:
+    string name;
+    int age;
+    void display() {
+        cout &lt;&lt; name &lt;&lt; " " &lt;&lt; age;
+    }
+};
+
+int main() {
+    Student s1;
+    s1.name = "Alice";
+    s1.age = 20;
+    s1.display();
+}
+  </pre>
+  <p>Encapsulation: private data, public methods</p>
+  <p>Inheritance example:</p>
+  <pre>
+class Person {
+public: string name; int age;
+};
+
+class Teacher : public Person {
+public: string subject;
+};
+  </pre>
+  <p>Polymorphism: function overloading & overriding</p>
+  <p>Abstraction: abstract classes and pure virtual functions</p>
+
+  <h5>8. Arrays, Strings & Vectors</h5>
+  <pre>
+Array: int arr[5] = {1,2,3,4,5};
+String (C++): string name = "Alice";
+
+Vector (dynamic array):
+#include &lt;vector&gt;
+vector&lt;int&gt; v = {1,2,3};
+v.push_back(4);
+  </pre>
+
+  <h5>9. Pointers & References</h5>
+  <pre>
+Pointer basics same as C: int *p = &amp;x;
+
+Reference variable: alias for another variable
+int a = 10;
+int &ref = a;
+ref = 20;  // a becomes 20
+  </pre>
+
+  <h5>10. File Handling</h5>
+  <pre>
+ofstream → write, ifstream → read, fstream → read/write
+
+#include &lt;fstream&gt;
+ofstream file("data.txt");
+file &lt;&lt; "Hello C++";
+file.close();
+  </pre>
+
+  <h5>11. Templates</h5>
+  <pre>
+template &lt;typename T&gt;
+T add(T a, T b) {
+    return a + b;
+}
+  </pre>
+
+  <h5>12. Exception Handling</h5>
+  <pre>
+try {
+    int a = 10/0;
+} catch (exception &amp;e) {
+    cout &lt;&lt; "Error: " &lt;&lt; e.what();
+}
+  </pre>
+
+  <h5>13. Summary</h5>
+  <ul>
+    <li>C++ = C + OOP + advanced features</li>
+    <li>Used for performance-critical apps</li>
+    <li>Supports procedural + object-oriented + generic programming</li>
+  </ul>
+</div>
+
+
+          <!-- Java Language -->
+          <div id="java" class="sub-tab-content">
+  <h4>Java Programming Language</h4>
+
+  <h5>1. Introduction</h5>
+  <p>Developed by James Gosling in 1995 at Sun Microsystems.</p>
+  <p>Object-oriented, platform-independent (JVM).</p>
+  <p>Applications: Web apps, Android apps, enterprise software.</p>
+
+  <h5>2. Basic Syntax</h5>
+  <pre>
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, Java!");
+    }
+}
+  </pre>
+  <p><code>class</code> → defines blueprint</p>
+  <p><code>main()</code> → entry point</p>
+  <p><code>System.out.println()</code> → prints text</p>
+
+  <h5>3. Data Types & Variables</h5>
+  <ul>
+    <li>Primitive types: <code>int</code>, <code>float</code>, <code>double</code>, <code>char</code>, <code>boolean</code>, <code>long</code>, <code>byte</code>, <code>short</code></li>
+    <li>Reference types: objects, arrays, strings</li>
+    <li>Variable declaration example: <code>int age = 25;</code></li>
+  </ul>
+
+  <h5>4. Operators & Control Statements</h5>
+  <p>Same as C/C++</p>
+  <p>Loops: <code>for</code>, <code>while</code>, <code>do-while</code>, enhanced <code>for</code> loop</p>
+  <p>Decision-making: <code>if</code>, <code>else</code>, <code>switch</code></p>
+
+  <h5>5. Functions (Methods)</h5>
+  <pre>
+public int add(int x, int y) {
+    return x + y;
+}
+  </pre>
+  <p>Method overloading: same name, different parameters</p>
+  <p>Method overriding: subclass changes superclass method</p>
+
+  <h5>6. Object-Oriented Concepts</h5>
+  <pre>
+Class & Object:
+
+class Student {
+    String name;
+    int age;
+    void display() {
+        System.out.println(name + " " + age);
+    }
+}
+Student s1 = new Student();
+  </pre>
+  <p>Encapsulation: private fields + getters/setters</p>
+  <p>Inheritance: <code>extends</code> keyword</p>
+  <p>Polymorphism: compile-time (overloading), run-time (overriding)</p>
+  <p>Abstraction: abstract classes & interfaces</p>
+
+  <h5>7. Arrays & Strings</h5>
+  <pre>
+Array: int[] arr = {1,2,3};
+String: immutable
+String name = "Alice";
+int length = name.length();
+StringBuilder: mutable strings
+  </pre>
+
+  <h5>8. Exception Handling</h5>
+  <pre>
+try {
+    int a = 10/0;
+} catch(ArithmeticException e) {
+    System.out.println("Error: " + e);
+}
+  </pre>
+
+  <h5>9. File I/O</h5>
+  <pre>
+import java.io.*;
+BufferedReader br = new BufferedReader(new FileReader("file.txt"));
+String line = br.readLine();
+br.close();
+  </pre>
+
+  <h5>10. Advanced Features</h5>
+  <ul>
+    <li>Packages → organize classes</li>
+    <li>Multithreading → concurrent execution</li>
+    <li>Collections → List, Set, Map</li>
+    <li>Generics → type-safe classes & methods</li>
+  </ul>
+
+  <h5>11. Summary</h5>
+  <ul>
+    <li>Java = Write Once, Run Anywhere (JVM)</li>
+    <li>Strong OOP, huge libraries, robust exception handling</li>
+    <li>Ideal for enterprise apps, Android, backend systems</li>
+  </ul>
+</div>
+
+
+          <!-- Python Language -->
+          <div id="python" class="sub-tab-content">
+  <h4>Python Programming Language</h4>
+
+  <h5>1. Introduction</h5>
+  <p>Developed by Guido van Rossum in 1991</p>
+  <p>Interpreted, high-level, dynamically typed</p>
+  <p>Supports procedural, object-oriented, and functional programming</p>
+  <p>Applications: web development, data science, AI/ML, automation, scripting</p>
+
+  <h5>2. Basic Syntax</h5>
+  <pre>
+print("Hello, Python!")
+  </pre>
+  <p>Indentation = block of code</p>
+  <p>No semicolons or braces needed</p>
+
+  <h5>3. Data Types & Variables</h5>
+  <ul>
+    <li>Numbers: <code>int</code>, <code>float</code>, <code>complex</code></li>
+    <li>String: "Hello" or 'Hello'</li>
+    <li>Boolean: <code>True</code>/<code>False</code></li>
+    <li>List: <code>[1,2,3]</code></li>
+    <li>Tuple: <code>(1,2,3)</code></li>
+    <li>Dictionary: <code>{"name":"Alice"}</code></li>
+    <li>Variable examples: <code>age = 25</code>, <code>pi = 3.14159</code></li>
+  </ul>
+
+  <h5>4. Operators</h5>
+  <ul>
+    <li>Arithmetic: + - * / % ** //</li>
+    <li>Comparison: == != > < >= <=</li>
+    <li>Logical: and, or, not</li>
+    <li>Assignment: =, +=, -=, *=, /=, %=, **=, //=</li>
+  </ul>
+
+  <h5>5. Control Statements</h5>
+  <p>Decision making: <code>if</code>, <code>elif</code>, <code>else</code></p>
+  <p>Loops: <code>for item in list:</code>, <code>while condition:</code></p>
+  <p>Loop control: <code>break</code>, <code>continue</code>, <code>pass</code></p>
+
+  <h5>6. Functions</h5>
+  <pre>
+def add(x, y):
+    return x + y
+  </pre>
+  <p>Supports default arguments, keyword arguments, variable-length arguments</p>
+  <p>Lambda functions: <code>square = lambda x: x*x</code></p>
+
+  <h5>7. Object-Oriented Concepts</h5>
+  <pre>
+class Student:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+    def display(self):
+        print(self.name, self.age)
+
+s1 = Student("Alice", 20)
+s1.display()
+  </pre>
+  <p>Encapsulation: private variables with <code>_</code> or <code>__</code></p>
+  <p>Inheritance: <code>class Teacher(Student):</code></p>
+  <p>Polymorphism: overriding methods</p>
+  <p>Abstraction: abstract base classes (abc module)</p>
+
+  <h5>8. Lists, Tuples, Dictionaries, Sets</h5>
+  <ul>
+    <li>List: mutable <code>[1,2,3]</code></li>
+    <li>Tuple: immutable <code>(1,2,3)</code></li>
+    <li>Dictionary: key-value pairs <code>{"key":"value"}</code></li>
+    <li>Set: unique elements <code>{1,2,3}</code></li>
+  </ul>
+
+  <h5>9. File Handling</h5>
+  <pre>
+with open("file.txt","r") as f:
+    content = f.read()
+  </pre>
+  <p>Modes: r, w, a, rb, wb</p>
+
+  <h5>10. Advanced Topics</h5>
+  <ul>
+    <li>Modules & Packages: import libraries (<code>import math</code>)</li>
+    <li>Exception Handling: <code>try-except-finally</code></li>
+    <li>Decorators: modify functions</li>
+    <li>Generators: <code>yield</code> to save memory</li>
+    <li>List comprehensions: <code>[x*x for x in range(5)]</code></li>
+  </ul>
+
+  <h5>11. Summary</h5>
+  <ul>
+    <li>Python = simple, readable, versatile</li>
+    <li>Used in web, AI/ML, data science, automation</li>
+    <li>Focus on rapid development and easy syntax</li>
+  </ul>
+</div>
+ </div>
+</div>
+
+
+      <!-- Core Skills -->
+<div id="core-skills" class="tab-content">
+  <h3>Core Skills</h3>
+  <ul>
+    <li>Problem Solving & Logical Thinking</li>
+    <li>Understanding of Algorithms & Data Structures</li>
+    <li>Knowledge of C, C++, Java, Python</li>
+    <li>Object-Oriented Programming Concepts</li>
+    <li>Debugging & Testing Skills</li>
+    <li>Version Control (Git)</li>
+    <li>Basic Knowledge of Databases</li>
+    <li>Collaboration & Communication Skills</li>
+  </ul>
+</div>
+
+      <!-- Career Opportunities -->
+    <div id="career" class="tab-content">
+    <h3>Career Opportunities</h3>
+      <ul>
+        <li>Software Developer</li>
+        <li>Backend Developer</li>
+        <li>Full Stack Developer</li>
+        <li>Embedded Systems Engineer</li>
+        <li>Data Scientist (Python)</li>
+        <li>AI/ML Developer (Python)</li>
+      </ul>
+
+    <h3>Internship Opportunities</h3>
+      <ul>
+        <li>Internship at GSR Technologicals in Software Development</li>
+        <li>Python Development Internship</li>
+      </ul>
+      
+    </div>
+  </section>
+</div>

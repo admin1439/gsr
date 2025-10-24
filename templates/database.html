@@ -1,0 +1,513 @@
+<div class="content-body">
+  <section class="content-section database-section two-column-layout">
+    <!-- Left: Tabs -->
+    <div class="tabs-list">
+      <button class="tab-btn active" onclick="showTabContent('overview')">Overview</button>
+      <button class="tab-btn" onclick="showTabContent('technologies')">Key Technologies</button>
+      <button class="tab-btn" onclick="showTabContent('core-skills')">Core Skills</button>
+      <button class="tab-btn" onclick="showTabContent('career')">Career Opportunities</button>
+    </div>
+
+    <!-- Right: Tab Content -->
+    <div class="tab-contents">
+      
+      <!-- Overview -->
+      <div id="overview" class="tab-content active">
+        <h3>Database Management Overview</h3>
+        <p>
+          Database Management refers to the process of storing, organizing, and managing data efficiently using
+          a Database Management System (DBMS). It ensures secure, reliable, and optimized handling of data
+          for applications, businesses, and organizations.
+        </p>
+        <p>
+          A DBMS allows users to:
+        </p>
+        <ul>
+          <li>Create and manage databases</li>
+          <li>Store and retrieve information</li>
+          <li>Ensure data integrity, security, and consistency</li>
+          <li>Perform transactions with ACID properties</li>
+        </ul>
+        <p>
+          Popular DBMS technologies include <b>MySQL</b>, <b>PostgreSQL</b>, <b>MongoDB</b>, and <b>SQLite</b>,
+          each serving different purposes in relational (SQL) and non-relational (NoSQL) environments.
+        </p>
+      </div>
+
+      <!-- Key Technologies -->
+      <div id="technologies" class="tab-content">
+        <h3 class="tab-heading">Key Technologies</h3>
+
+        <!-- Sub-tabs -->
+        <div class="sub-tabs">
+          <button class="sub-tab-btn active" onclick="showSubTab('mysql')">MySQL</button>
+          <button class="sub-tab-btn" onclick="showSubTab('postgresql')">PostgreSQL</button>
+          <button class="sub-tab-btn" onclick="showSubTab('mongodb')">MongoDB</button>
+          <button class="sub-tab-btn" onclick="showSubTab('sqlite')">SQLite</button>
+        </div>
+
+        <!-- Sub-tab contents -->
+        <div class="sub-tab-content-area">
+          
+          <!-- MySQL -->
+          <div id="mysql" class="sub-tab-content active">
+            <h4>1. Databases &amp; Tables</h4>
+  <h5>Theory:</h5>
+  <p>A database is a collection of related data stored in an organized way. A table stores data in rows and columns. A schema defines the structure.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE DATABASE university;
+USE university;
+CREATE TABLE students (
+  student_id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  age INT CHECK (age &gt; 0),
+  email VARCHAR(100) UNIQUE
+);
+</code></pre>
+
+  <h4>2. Data Types</h4>
+  <h5>Theory:</h5>
+  <p>Numeric (INT, BIGINT, DECIMAL), String (CHAR, VARCHAR, TEXT), Date/Time (DATE, DATETIME, TIMESTAMP).</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE TABLE products (
+  product_id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100),
+  price DECIMAL(10,2),
+  available BOOLEAN DEFAULT TRUE,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+</code></pre>
+
+  <h4>3. Keys &amp; Constraints</h4>
+  <h5>Theory:</h5>
+  <p>Primary Key, Foreign Key, Unique, Check constraints enforce integrity.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE TABLE orders (
+  order_id INT AUTO_INCREMENT PRIMARY KEY,
+  student_id INT,
+  amount DECIMAL(10,2) NOT NULL CHECK (amount &gt; 0),
+  FOREIGN KEY (student_id) REFERENCES students(student_id)
+);
+</code></pre>
+
+  <h4>4. Indexes</h4>
+  <h5>Theory:</h5>
+  <p>Indexes improve query performance.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE INDEX idx_students_email ON students(email);
+</code></pre>
+
+  <h4>5. Transactions &amp; ACID</h4>
+  <h5>Theory:</h5>
+  <p>ACID = Atomicity, Consistency, Isolation, Durability — ensures reliable transactions.</p>
+  <h5>Code Example:</h5>
+  <pre><code>START TRANSACTION;
+INSERT INTO orders (student_id, amount) VALUES (1, 500);
+UPDATE students SET age = age + 1 WHERE student_id = 1;
+COMMIT;
+</code></pre>
+
+  <h4>6. Joins</h4>
+  <h5>Theory:</h5>
+  <p>Combine rows from multiple tables: INNER JOIN (matches), LEFT JOIN (all left + matches), RIGHT JOIN (all right + matches).</p>
+  <h5>Code Example:</h5>
+  <pre><code>SELECT s.name, o.amount
+FROM students s
+INNER JOIN orders o ON s.student_id = o.student_id;
+</code></pre>
+
+  <h4>7. Views</h4>
+  <h5>Theory:</h5>
+  <p>Views are virtual tables defined by queries.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE VIEW student_orders AS
+SELECT s.name, o.amount
+FROM students s JOIN orders o ON s.student_id = o.student_id;
+</code></pre>
+
+  <h4>8. Stored Procedures &amp; Functions</h4>
+  <h5>Theory:</h5>
+  <p>Stored procedures are reusable SQL blocks; functions return a value.</p>
+  <h5>Code Example:</h5>
+  <pre><code>DELIMITER //
+CREATE PROCEDURE GetAllStudents()
+BEGIN
+  SELECT * FROM students;
+END //
+DELIMITER ;
+</code></pre>
+
+  <h4>9. Triggers</h4>
+  <h5>Theory:</h5>
+  <p>Triggers run automatically on events like INSERT, UPDATE, DELETE.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE TRIGGER before_student_insert
+BEFORE INSERT ON students
+FOR EACH ROW
+SET NEW.name = UPPER(NEW.name);
+</code></pre>
+
+  <h4>10. Security &amp; User Management</h4>
+  <h5>Theory:</h5>
+  <p>Control access using users, privileges and roles.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE USER 'student_user'@'localhost' IDENTIFIED BY 'password';
+GRANT SELECT, INSERT ON university.* TO 'student_user'@'localhost';
+</code></pre>
+
+  <h4>11. Backup &amp; Recovery</h4>
+  <h5>Theory:</h5>
+  <p>Use <code>mysqldump</code> for logical backups; restore via SQL import.</p>
+  <h5>Code Example:</h5>
+  <pre><code>mysqldump -u root -p university &gt; backup.sql
+mysql -u root -p university &lt; backup.sql
+</code></pre>
+          </div>
+
+          <!-- PostgreSQL -->
+          <div id="postgresql" class="sub-tab-content">
+            <h4>1. Databases &amp; Tables</h4>
+  <h5>Theory:</h5>
+  <p>A PostgreSQL database contains schemas. A schema organizes tables, views, and functions. A table stores rows and columns.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE DATABASE university;
+\c university;   -- connect
+
+CREATE TABLE students (
+  student_id SERIAL PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  age INT CHECK (age &gt; 0),
+  email VARCHAR(100) UNIQUE
+);
+</code></pre>
+
+  <h4>2. Data Types</h4>
+  <h5>Theory:</h5>
+  <p>Numeric: INT, NUMERIC, REAL, DOUBLE PRECISION</p>
+  <p>String: CHAR, VARCHAR, TEXT</p>
+  <p>Date/Time: DATE, TIME, TIMESTAMP, INTERVAL</p>
+  <p>Boolean: TRUE/FALSE</p>
+  <p>Advanced: JSON, UUID, ARRAY, HSTORE</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE TABLE products (
+  product_id SERIAL PRIMARY KEY,
+  name TEXT NOT NULL,
+  price NUMERIC(10,2),
+  available BOOLEAN DEFAULT TRUE,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  tags TEXT[]
+);
+</code></pre>
+
+  <h4>3. Keys &amp; Constraints</h4>
+  <h5>Theory:</h5>
+  <p>Primary Key → Unique row identifier</p>
+  <p>Foreign Key → Links tables</p>
+  <p>Unique, Not Null, Check → Maintain data integrity</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE TABLE orders (
+  order_id SERIAL PRIMARY KEY,
+  student_id INT REFERENCES students(student_id) ON DELETE CASCADE,
+  amount NUMERIC NOT NULL CHECK (amount &gt; 0)
+);
+</code></pre>
+
+  <h4>4. Indexes</h4>
+  <h5>Theory:</h5>
+  <p>PostgreSQL supports B-Tree, Hash, GIN, GiST, BRIN indexes.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE INDEX idx_students_email ON students(email);
+CREATE INDEX idx_products_name ON products USING GIN (to_tsvector('english', name));
+</code></pre>
+
+  <h4>5. Transactions &amp; ACID</h4>
+  <h5>Theory:</h5>
+  <p>PostgreSQL guarantees ACID compliance.</p>
+  <h5>Code Example:</h5>
+  <pre><code>BEGIN;
+INSERT INTO orders (student_id, amount) VALUES (1, 500);
+UPDATE students SET age = age + 1 WHERE student_id = 1;
+COMMIT;
+</code></pre>
+
+  <h4>6. Joins</h4>
+  <h5>Theory:</h5>
+  <p>Supports INNER, LEFT, RIGHT, FULL joins.</p>
+  <h5>Code Example:</h5>
+  <pre><code>SELECT s.name, o.amount
+FROM students s
+INNER JOIN orders o ON s.student_id = o.student_id;
+</code></pre>
+
+  <h4>7. Views</h4>
+  <h5>Theory:</h5>
+  <p>Views are virtual tables for simplifying queries.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE VIEW student_orders AS
+SELECT s.name, o.amount
+FROM students s
+JOIN orders o ON s.student_id = o.student_id;
+</code></pre>
+
+  <h4>8. Functions &amp; Procedures</h4>
+  <h5>Theory:</h5>
+  <p>Function → returns a value. Procedure → performs actions.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE FUNCTION get_student_age(sid INT)
+RETURNS INT AS $$
+BEGIN
+  RETURN (SELECT age FROM students WHERE student_id = sid);
+END;
+$$ LANGUAGE plpgsql;
+</code></pre>
+
+  <h4>9. Triggers</h4>
+  <h5>Theory:</h5>
+  <p>Triggers perform automatic actions on INSERT, UPDATE, DELETE.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE TABLE audit_log (
+  log_id SERIAL PRIMARY KEY,
+  action TEXT,
+  log_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE OR REPLACE FUNCTION log_student_changes()
+RETURNS TRIGGER AS $$
+BEGIN
+  INSERT INTO audit_log (action) VALUES ('Student table modified');
+  RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+CREATE TRIGGER student_update_trigger
+AFTER UPDATE ON students
+FOR EACH ROW
+EXECUTE FUNCTION log_student_changes();
+</code></pre>
+
+  <h4>10. Security &amp; User Management</h4>
+  <h5>Theory:</h5>
+  <p>Manage users & roles with GRANT/REVOKE.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE ROLE student_user LOGIN PASSWORD 'mypassword';
+GRANT SELECT ON students TO student_user;
+</code></pre>
+
+  <h4>11. Backup &amp; Recovery</h4>
+  <h5>Theory:</h5>
+  <p>Use <code>pg_dump</code>, <code>pg_restore</code> for logical backup. PITR with WAL logs.</p>
+  <h5>Code Example (CLI):</h5>
+  <pre><code>pg_dump university &gt; backup.sql
+psql -d university -f backup.sql
+</code></pre>
+          </div>
+
+          <!-- MongoDB -->
+          <div id="mongodb" class="sub-tab-content">
+            <h4>1. Databases &amp; Collections</h4>
+  <h5>Theory:</h5>
+  <p>MongoDB stores data in databases. A collection is like a table. A document is like a row (JSON-like).</p>
+  <h5>Code Example:</h5>
+  <pre><code>use university;
+
+db.students.insertOne({
+  name: "Alice",
+  age: 20,
+  email: "alice@example.com"
+});
+</code></pre>
+
+  <h4>2. Data Types</h4>
+  <h5>Theory:</h5>
+  <p>Supports String, Number, Boolean, Date, Array, Object, Null, ObjectId, Binary, JSON.</p>
+  <h5>Code Example:</h5>
+  <pre><code>db.products.insertOne({
+  name: "Laptop",
+  price: 65000,
+  available: true,
+  tags: ["electronics", "computers"],
+  created_at: new Date()
+});
+</code></pre>
+
+  <h4>3. Indexes</h4>
+  <h5>Theory:</h5>
+  <p>Indexes improve query speed.</p>
+  <h5>Code Example:</h5>
+  <pre><code>db.students.createIndex({ email: 1 });
+</code></pre>
+
+  <h4>4. CRUD Operations</h4>
+  <h5>Theory:</h5>
+  <p>CRUD: Insert, Find, Update, Delete operations.</p>
+  <h5>Code Example:</h5>
+  <pre><code>db.students.find({ age: { $gt: 18 } });
+db.students.updateOne({ name: "Alice" }, { $set: { age: 21 } });
+db.students.deleteOne({ name: "Alice" });
+</code></pre>
+
+  <h4>5. Aggregation</h4>
+  <h5>Theory:</h5>
+  <p>Aggregation is used for data analysis, grouping, and filtering.</p>
+  <h5>Code Example:</h5>
+  <pre><code>db.orders.aggregate([
+  { $group: { _id: "$student_id", totalAmount: { $sum: "$amount" } } }
+]);
+</code></pre>
+
+  <h4>6. Transactions &amp; ACID</h4>
+  <h5>Theory:</h5>
+  <p>MongoDB supports multi-document transactions (since v4.0).</p>
+  <h5>Code Example:</h5>
+  <pre><code>const session = db.getMongo().startSession();
+session.startTransaction();
+session.getDatabase("university").orders.insertOne({ student_id: 1, amount: 500 });
+session.commitTransaction();
+</code></pre>
+
+  <h4>7. Security &amp; User Management</h4>
+  <h5>Theory:</h5>
+  <p>Users, roles, and authentication are used to control access.</p>
+  <h5>Code Example:</h5>
+  <pre><code>db.createUser({
+  user: "student_user",
+  pwd: "mypassword",
+  roles: ["readWrite"]
+});
+</code></pre>
+
+  <h4>8. Backup &amp; Recovery</h4>
+  <h5>Theory:</h5>
+  <p><code>mongodump</code> and <code>mongorestore</code> are used for backup and recovery.</p>
+  <h5>Code Example (CLI):</h5>
+  <pre><code>mongodump --db university --out /backup/
+mongorestore --db university /backup/university
+</code></pre>
+          </div>
+
+          <!-- SQLite -->
+          <div id="sqlite" class="sub-tab-content">
+            <h4>1. Databases &amp; Tables</h4>
+  <h5>Theory:</h5>
+  <p>SQLite is a lightweight embedded database stored in a single file.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE TABLE students (
+    student_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    age INTEGER,
+    email TEXT UNIQUE
+);
+</code></pre>
+
+  <h4>2. Data Types</h4>
+  <h5>Theory:</h5>
+  <p>SQLite uses dynamic typing with storage classes: <b>INTEGER, REAL, TEXT, BLOB, NULL</b>.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE TABLE products (
+    product_id INTEGER PRIMARY KEY,
+    name TEXT,
+    price REAL,
+    available INTEGER DEFAULT 1
+);
+</code></pre>
+
+  <h4>3. Keys &amp; Constraints</h4>
+  <h5>Theory:</h5>
+  <p>SQLite supports Primary Key, Foreign Key, Unique, Not Null, and Check constraints.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE TABLE orders (
+    order_id INTEGER PRIMARY KEY,
+    student_id INTEGER,
+    amount REAL CHECK (amount > 0),
+    FOREIGN KEY (student_id) REFERENCES students(student_id)
+);
+</code></pre>
+
+  <h4>4. Indexes</h4>
+  <h5>Theory:</h5>
+  <p>SQLite supports single-column and multi-column indexes.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE INDEX idx_students_email ON students(email);
+</code></pre>
+
+  <h4>5. Transactions</h4>
+  <h5>Theory:</h5>
+  <p>SQLite supports atomic transactions with commit and rollback.</p>
+  <h5>Code Example:</h5>
+  <pre><code>BEGIN TRANSACTION;
+INSERT INTO orders (student_id, amount) VALUES (1, 500);
+UPDATE students SET age = age + 1 WHERE student_id = 1;
+COMMIT;
+</code></pre>
+
+  <h4>6. Joins</h4>
+  <h5>Theory:</h5>
+  <p>SQLite supports INNER JOIN, LEFT JOIN, and CROSS JOIN.</p>
+  <h5>Code Example:</h5>
+  <pre><code>SELECT s.name, o.amount
+FROM students s
+INNER JOIN orders o ON s.student_id = o.student_id;
+</code></pre>
+
+  <h4>7. Views</h4>
+  <h5>Theory:</h5>
+  <p>A view is a virtual table that stores a query for reusability.</p>
+  <h5>Code Example:</h5>
+  <pre><code>CREATE VIEW student_orders AS
+SELECT s.name, o.amount
+FROM students s
+JOIN orders o ON s.student_id = o.student_id;
+</code></pre>
+
+  <h4>8. Security &amp; Backup</h4>
+  <h5>Theory:</h5>
+  <p>SQLite has limited user management (handled at application level).  
+  Backup is simple: copy the database file.</p>
+  <h5>Code Example (CLI):</h5>
+  <pre><code>sqlite3 university.db ".backup university_backup.db"
+</code></pre>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Core Skills -->
+      <div id="core-skills" class="tab-content">
+        <h3>Core Skills</h3>
+        <ul>
+          <li>Understanding Relational Databases (SQL)</li>
+          <li>Knowledge of NoSQL Databases (MongoDB)</li>
+          <li>Proficiency in SQL Queries (DDL, DML, DCL, TCL)</li>
+          <li>Data Modeling & Normalization</li>
+          <li>Indexing & Query Optimization</li>
+          <li>Database Transactions & ACID Principles</li>
+          <li>Backup & Recovery Methods</li>
+          <li>User Management & Security</li>
+          <li>Experience with DB Tools (pgAdmin, phpMyAdmin, MongoDB Compass, SQLite Browser)</li>
+        </ul>
+      </div>
+
+      <!-- Career -->
+      <div id="career" class="tab-content">
+        <h3>Career Opportunities</h3>
+        <ul>
+          <li>Database Administrator (DBA)</li>
+          <li>SQL Developer</li>
+          <li>Data Engineer</li>
+          <li>Backend Developer (with DB expertise)</li>
+          <li>Big Data Specialist</li>
+          <li>Cloud Database Engineer</li>
+        </ul>
+
+        <h3>Internship Opportunities</h3>
+        <ul>
+          <li>Internship at IT companies focusing on DBMS</li>
+          <li>Database Development Internship</li>
+          <li>Data Engineering Internship</li>
+          <li> Internship at GSR Technologicals</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+</div>

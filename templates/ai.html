@@ -1,0 +1,344 @@
+<div class="content-body">
+  <section class="content-section ai-section two-column-layout">
+    <!-- Left: Tabs -->
+    <div class="tabs-list">
+      <button class="tab-btn active" onclick="showTabContent('overview')">Overview</button>
+      <button class="tab-btn" onclick="showTabContent('technologies')">Key Technologies</button>
+      <button class="tab-btn" onclick="showTabContent('core-skills')">Core Skills</button>
+      <button class="tab-btn" onclick="showTabContent('career')">Career Opportunities</button>
+    </div>
+
+    <!-- Right: Tab Content -->
+    <div class="tab-contents">
+
+      <!-- Overview -->
+      <div id="overview" class="tab-content active">
+        <h3>AI & ML Overview</h3>
+        <p>
+          Artificial Intelligence (AI) enables machines to mimic human intelligence, while Machine Learning (ML) allows systems to learn patterns from data and improve performance over time. AI & ML are applied in predictive analytics, natural language processing, computer vision, and robotics.
+        </p>
+        <ul>
+          <li>AI: Simulating human-like intelligence in machines</li>
+          <li>ML: Algorithms that learn from data and improve automatically</li>
+          <li>Deep Learning: Neural networks for complex pattern recognition</li>
+          <li>Applications: Healthcare, finance, autonomous vehicles, NLP, robotics</li>
+        </ul>
+      </div>
+
+      <!-- Key Technologies -->
+      <div id="technologies" class="tab-content">
+        <h3 class="tab-heading">Key Technologies</h3>
+
+        <!-- Sub-tabs -->
+        <div class="sub-tabs">
+          <button class="sub-tab-btn active" onclick="showSubTab('machine-learning')">Machine Learning</button>
+          <button class="sub-tab-btn" onclick="showSubTab('deep-learning')">Deep Learning</button>
+          <button class="sub-tab-btn" onclick="showSubTab('nlp')">Natural Language Processing (NLP)</button>
+          <button class="sub-tab-btn" onclick="showSubTab('ai-tools')">AI Tools & Frameworks</button>
+        </div>
+
+        <!-- Sub-tab contents -->
+        <div class="sub-tab-content-area">
+
+          <!-- Machine Learning -->
+          <div id="machine-learning" class="sub-tab-content active">
+            <h4>Machine Learning (ML)</h4>
+  
+  <h5>Theory:</h5>
+  <p>
+    Machine Learning is a subset of Artificial Intelligence (AI) that enables computers to learn from data 
+    and improve performance on tasks without being explicitly programmed. 
+    It focuses on building algorithms and models that can identify patterns, make predictions, and support decision-making.
+  </p>
+
+  <h5>Key Concepts:</h5>
+  <ul>
+    <li><b>Supervised Learning:</b> Learning from labeled data to make predictions. Examples: Regression, Classification.</li>
+    <li><b>Unsupervised Learning:</b> Learning from unlabeled data to find patterns or groupings. Examples: Clustering, Dimensionality Reduction.</li>
+    <li><b>Semi-Supervised Learning:</b> Combines a small amount of labeled data with a large amount of unlabeled data.</li>
+    <li><b>Reinforcement Learning:</b> Learning through trial and error by interacting with an environment to maximize rewards.</li>
+    <li><b>Overfitting & Underfitting:</b> Overfitting occurs when a model is too complex and captures noise; underfitting occurs when a model is too simple and misses patterns.</li>
+    <li><b>Feature Engineering:</b> Selecting, transforming, and creating relevant features from raw data to improve model performance.</li>
+    <li><b>Model Evaluation Metrics:</b> Accuracy, Precision, Recall, F1-Score, ROC-AUC, Mean Squared Error (MSE), etc.</li>
+  </ul>
+
+  <h5>Core Algorithms:</h5>
+  <ul>
+    <li><b>Linear Regression:</b> Predicting a continuous value based on input variables.</li>
+    <li><b>Logistic Regression:</b> Predicting binary outcomes.</li>
+    <li><b>Decision Trees:</b> Tree-based model for classification and regression.</li>
+    <li><b>Random Forest:</b> Ensemble of decision trees for better accuracy.</li>
+    <li><b>Support Vector Machines (SVM):</b> Finds optimal boundaries between classes.</li>
+    <li><b>K-Nearest Neighbors (KNN):</b> Classifies based on nearest data points.</li>
+    <li><b>Clustering Algorithms:</b> K-Means, Hierarchical Clustering for grouping data.</li>
+    <li><b>Gradient Boosting Algorithms:</b> XGBoost, LightGBM for high-performance prediction.</li>
+  </ul>
+
+  <h5>Steps in Machine Learning Workflow:</h5>
+  <ol>
+    <li>Data Collection – Gather relevant data for the problem.</li>
+    <li>Data Preprocessing – Clean, normalize, and handle missing values.</li>
+    <li>Feature Selection/Engineering – Choose or create the most important variables.</li>
+    <li>Model Selection – Choose an appropriate algorithm.</li>
+    <li>Training – Fit the model on the training data.</li>
+    <li>Evaluation – Test the model on unseen data and assess performance.</li>
+    <li>Hyperparameter Tuning – Optimize model parameters for better accuracy.</li>
+    <li>Deployment – Integrate the model into applications for real-world use.</li>
+    <li>Monitoring – Continuously track performance and retrain if needed.</li>
+  </ol>
+
+  <h5>Popular Tools & Libraries:</h5>
+  <ul>
+    <li>Python, R</li>
+    <li>Scikit-learn, Pandas, NumPy</li>
+    <li>TensorFlow, PyTorch, Keras</li>
+    <li>Jupyter Notebook, Google Colab</li>
+  </ul>
+
+  <h5>Applications:</h5>
+  <ul>
+    <li>Spam detection in emails</li>
+    <li>Recommendation systems (Netflix, Amazon)</li>
+    <li>Fraud detection in banking</li>
+    <li>Image recognition & computer vision</li>
+    <li>Predictive analytics and forecasting</li>
+    <li>Natural Language Processing (NLP)</li>
+  </ul>
+          </div>
+
+          <!-- Deep Learning -->
+          <div id="deep-learning" class="sub-tab-content">
+            <h4>Deep Learning (DL)</h4>
+
+  <h5>Theory:</h5>
+  <p>
+    Deep Learning is a subset of Machine Learning that uses neural networks with multiple layers (deep neural networks) 
+    to automatically learn representations of data. It is particularly effective for tasks involving large amounts of 
+    unstructured data such as images, audio, and text.
+  </p>
+
+  <h5>Key Concepts:</h5>
+  <ul>
+    <li><b>Artificial Neural Networks (ANN):</b> Basic building block of DL, consisting of input, hidden, and output layers.</li>
+    <li><b>Activation Functions:</b> Introduce non-linearity (e.g., ReLU, Sigmoid, Tanh) allowing the network to learn complex patterns.</li>
+    <li><b>Forward Propagation:</b> Process of passing inputs through the network to get outputs.</li>
+    <li><b>Backpropagation:</b> Algorithm to update network weights using gradients and reduce error.</li>
+    <li><b>Loss Function:</b> Measures the difference between predicted and actual values (e.g., MSE, Cross-Entropy).</li>
+    <li><b>Optimization Algorithms:</b> Techniques like Gradient Descent, Adam, RMSProp used to minimize loss.</li>
+    <li><b>Overfitting & Regularization:</b> Techniques like Dropout, L1/L2 regularization to prevent overfitting.</li>
+  </ul>
+
+  <h5>Popular Neural Network Types:</h5>
+  <ul>
+    <li><b>Feedforward Neural Networks (FNN):</b> Basic ANN for general prediction tasks.</li>
+    <li><b>Convolutional Neural Networks (CNN):</b> Specialized for image and video processing.</li>
+    <li><b>Recurrent Neural Networks (RNN):</b> Suitable for sequential data like time series and text.</li>
+    <li><b>Long Short-Term Memory (LSTM):</b> Advanced RNN to handle long-term dependencies.</li>
+    <li><b>Generative Adversarial Networks (GANs):</b> Two networks competing to generate realistic data.</li>
+    <li><b>Autoencoders:</b> Neural networks for data compression, denoising, and feature learning.</li>
+  </ul>
+
+  <h5>Deep Learning Workflow:</h5>
+  <ol>
+    <li>Data Collection – Gather large labeled or unlabeled datasets.</li>
+    <li>Data Preprocessing – Normalize, scale, augment, and clean the data.</li>
+    <li>Model Design – Choose network architecture (CNN, RNN, etc.).</li>
+    <li>Training – Feed data into the network and adjust weights using backpropagation.</li>
+    <li>Evaluation – Validate model performance using metrics like accuracy, F1-score, or IoU.</li>
+    <li>Hyperparameter Tuning – Adjust learning rate, batch size, number of layers, etc.</li>
+    <li>Deployment – Integrate model into real-world applications.</li>
+    <li>Monitoring – Track model performance, retrain with new data as needed.</li>
+  </ol>
+
+  <h5>Popular Tools & Libraries:</h5>
+  <ul>
+    <li>Python, R</li>
+    <li>TensorFlow, Keras, PyTorch</li>
+    <li>OpenCV (for computer vision)</li>
+    <li>Numpy, Pandas</li>
+    <li>Jupyter Notebook, Google Colab</li>
+  </ul>
+
+  <h5>Applications:</h5>
+  <ul>
+    <li>Image and Video Recognition (e.g., self-driving cars)</li>
+    <li>Natural Language Processing (e.g., chatbots, translation)</li>
+    <li>Speech Recognition (e.g., virtual assistants)</li>
+    <li>Medical Diagnosis (e.g., detecting tumors from images)</li>
+    <li>Generative AI (e.g., GANs creating realistic images)</li>
+    <li>Recommendation Systems</li>
+  </ul>
+          </div>
+
+          <!-- NLP -->
+          <div id="nlp" class="sub-tab-content">
+            <h4>Natural Language Processing (NLP)</h4>
+
+  <h5>Theory:</h5>
+  <p>
+    NLP is a branch of AI that focuses on the interaction between computers and human language. 
+    It enables machines to understand, interpret, and generate human language in a meaningful way.
+  </p>
+
+  <h5>Key Concepts:</h5>
+  <ul>
+    <li><b>Tokenization:</b> Splitting text into smaller units like words, sentences, or subwords.</li>
+    <li><b>Stop Words:</b> Common words like "the", "is", "and" that are often removed during preprocessing.</li>
+    <li><b>Lemmatization & Stemming:</b> Reducing words to their base or root form (e.g., "running" → "run").</li>
+    <li><b>Part-of-Speech (POS) Tagging:</b> Assigning word types (noun, verb, adjective, etc.).</li>
+    <li><b>Named Entity Recognition (NER):</b> Identifying entities like names, dates, locations.</li>
+    <li><b>Sentiment Analysis:</b> Determining the emotional tone (positive, negative, neutral) of text.</li>
+    <li><b>Text Classification:</b> Categorizing text into predefined classes (spam detection, topic classification).</li>
+    <li><b>Word Embeddings:</b> Representing words as dense vectors (Word2Vec, GloVe, FastText).</li>
+    <li><b>Language Models:</b> Predict next word or generate text (e.g., GPT, BERT, LSTM models).</li>
+  </ul>
+
+  <h5>NLP Workflow:</h5>
+  <ol>
+    <li>Data Collection – Gather text data from sources like web, documents, or social media.</li>
+    <li>Data Preprocessing – Clean, normalize, tokenize, and remove stop words.</li>
+    <li>Feature Extraction – Convert text into numerical representations (TF-IDF, embeddings).</li>
+    <li>Model Selection – Choose algorithms like Naive Bayes, LSTM, Transformer-based models.</li>
+    <li>Training – Train model on labeled datasets.</li>
+    <li>Evaluation – Use metrics like Accuracy, Precision, Recall, F1-Score.</li>
+    <li>Deployment – Integrate NLP model into applications (chatbots, sentiment analysis tools).</li>
+    <li>Monitoring – Update and retrain models as new data becomes available.</li>
+  </ol>
+
+  <h5>Popular Tools & Libraries:</h5>
+  <ul>
+    <li>Python (NLTK, spaCy, TextBlob)</li>
+    <li>TensorFlow, Keras, PyTorch (for deep NLP)</li>
+    <li>Transformers library (Hugging Face)</li>
+    <li>Gensim (Word2Vec, Doc2Vec)</li>
+    <li>Scikit-learn (text classification, feature extraction)</li>
+    <li>Jupyter Notebook, Google Colab</li>
+  </ul>
+
+  <h5>Applications:</h5>
+  <ul>
+    <li>Chatbots and Virtual Assistants</li>
+    <li>Sentiment Analysis for social media and reviews</li>
+    <li>Language Translation (e.g., Google Translate)</li>
+    <li>Text Summarization</li>
+    <li>Information Retrieval and Search Engines</li>
+    <li>Speech Recognition and Conversational AI</li>
+    <li>Spam Detection in Emails</li>
+  </ul>
+          </div>
+
+          <!-- AI Tools & Frameworks -->
+          <div id="ai-tools" class="sub-tab-content">
+            <h4>AI & ML Tools – Overview</h4>
+  <p>
+    AI and Machine Learning rely on a variety of tools and platforms to build, train, and deploy intelligent applications. 
+    These tools help with data preprocessing, model development, evaluation, and deployment.
+  </p>
+
+  <h5>1. TensorFlow</h5>
+  <p>
+    TensorFlow is an open-source library developed by Google for building and training machine learning and deep learning models.
+    It supports neural networks, reinforcement learning, and scalable deployment across platforms.
+  </p>
+
+  <h5>2. PyTorch</h5>
+  <p>
+    PyTorch is an open-source deep learning framework developed by Facebook. 
+    It offers dynamic computation graphs, making it easy to experiment and debug models. 
+    Widely used for research and production.
+  </p>
+
+  <h5>3. Keras</h5>
+  <p>
+    Keras is a high-level neural network API, written in Python and capable of running on top of TensorFlow, Microsoft Cognitive Toolkit, or Theano. 
+    It allows for fast prototyping and easy experimentation with deep learning models.
+  </p>
+
+  <h5>4. Scikit-learn</h5>
+  <p>
+    Scikit-learn is a Python library for traditional machine learning algorithms, including regression, classification, clustering, and dimensionality reduction. 
+    It is easy to use and integrates well with other scientific libraries like NumPy and Pandas.
+  </p>
+
+  <h5>5. OpenCV</h5>
+  <p>
+    OpenCV (Open Source Computer Vision Library) is used for computer vision and image processing tasks. 
+    It allows building ML models for object detection, facial recognition, and image transformations.
+  </p>
+
+  <h5>6. Jupyter Notebook</h5>
+  <p>
+    Jupyter Notebook is an open-source web application that allows creating and sharing documents containing live code, equations, visualizations, and narrative text. 
+    It is commonly used for ML experimentation and visualization.
+  </p>
+
+  <h5>7. Google Colab</h5>
+  <p>
+    Google Colab provides a free cloud-based platform for running Python code, including ML and deep learning workflows. 
+    It supports GPU acceleration and is ideal for collaborative projects.
+  </p>
+
+  <h5>8. IBM Watson</h5>
+  <p>
+    IBM Watson offers AI-powered services for NLP, computer vision, speech-to-text, and predictive analytics. 
+    It provides APIs and tools to integrate AI capabilities into applications without deep ML expertise.
+  </p>
+
+  <h5>9. Microsoft Azure AI & ML</h5>
+  <p>
+    Microsoft Azure provides a cloud-based platform for developing, training, and deploying AI and ML models. 
+    It includes services like Azure Machine Learning, Cognitive Services, and Bot Service.
+  </p>
+
+  <h5>10. Amazon SageMaker</h5>
+  <p>
+    Amazon SageMaker is a fully managed service to build, train, and deploy machine learning models at scale. 
+    It integrates data preparation, model building, training, and deployment in one platform.
+  </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Core Skills -->
+      <div id="core-skills" class="tab-content">
+        <h3>Core Skills</h3>
+        <ul>
+          <li>Strong Python programming skills</li>
+          <li>Understanding of ML algorithms (regression, classification, clustering)</li>
+          <li>Deep Learning concepts and neural network architectures</li>
+          <li>Data preprocessing, feature engineering, and normalization</li>
+          <li>NLP techniques and text analytics</li>
+          <li>Experience with AI/ML frameworks (TensorFlow, PyTorch, scikit-learn)</li>
+          <li>Model evaluation, validation, and hyperparameter tuning</li>
+          <li>Data visualization and analysis (Matplotlib, Seaborn, Pandas)</li>
+          <li>Understanding of cloud AI services (AWS SageMaker, Azure ML, Google AI)</li>
+        </ul>
+      </div>
+
+      <!-- Career -->
+      <div id="career" class="tab-content">
+        <h3>Career Opportunities</h3>
+        <ul>
+          <li>Machine Learning Engineer</li>
+          <li>Data Scientist</li>
+          <li>AI Research Scientist</li>
+          <li>Deep Learning Engineer</li>
+          <li>Computer Vision Specialist</li>
+          <li>NLP Engineer</li>
+          <li>AI Consultant</li>
+        </ul>
+
+        <h3>Internship Opportunities</h3>
+        <ul>
+          <li>AI/ML Internship at IT and tech companies</li>
+          <li>Data Science Internship</li>
+          <li>Deep Learning / Computer Vision Internship</li>
+          <li>NLP Internship</li>
+          <li>Internship at GSR Technologicals</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+</div>

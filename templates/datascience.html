@@ -1,0 +1,531 @@
+<div class="content-body">
+  <section class="content-section data-science-section two-column-layout">
+    <!-- Left: Tabs -->
+    <div class="tabs-list">
+      <button class="tab-btn active" onclick="showTabContent('overview')">Overview</button>
+      <button class="tab-btn" onclick="showTabContent('technologies')">Key Technologies</button>
+      <button class="tab-btn" onclick="showTabContent('core-skills')">Core Skills</button>
+      <button class="tab-btn" onclick="showTabContent('career')">Career Opportunities</button>
+    </div>
+
+    <!-- Right: Tab Content -->
+    <div class="tab-contents">
+
+      <!-- Overview -->
+      <div id="overview" class="tab-content active">
+        <h3>Data Science & Analytics Overview</h3>
+        <p>
+          Data Science is the interdisciplinary field of extracting insights from structured and unstructured data using scientific methods, algorithms, and analytical tools. Analytics focuses on interpreting this data to support decision-making.
+        </p>
+        <ul>
+          <li>Data Collection & Cleaning</li>
+          <li>Statistical Analysis</li>
+          <li>Predictive Modeling & Machine Learning</li>
+          <li>Data Visualization & Reporting</li>
+          <li>Big Data & Cloud Analytics</li>
+        </ul>
+      </div>
+
+      <!-- Key Technologies -->
+      <div id="technologies" class="tab-content">
+        <h3 class="tab-heading">Key Technologies</h3>
+
+        <!-- Sub-tabs -->
+        <div class="sub-tabs">
+          <button class="sub-tab-btn active" onclick="showSubTab('python')">Python</button>
+          <button class="sub-tab-btn" onclick="showSubTab('r')">R</button>
+          <button class="sub-tab-btn" onclick="showSubTab('sql')">SQL</button>
+          <button class="sub-tab-btn" onclick="showSubTab('bi-tools')">Tableau / Power BI</button>
+        </div>
+
+        <!-- Sub-tab contents -->
+        <div class="sub-tab-content-area">
+
+          <!-- Python -->
+          <div id="python" class="sub-tab-content active">
+            <h4>Python for Data Science</h4>
+  <p>
+    Python is a popular programming language for data science due to its simplicity, readability, and rich ecosystem of libraries. 
+    It is widely used for data analysis, visualization, machine learning, and automation.
+  </p>
+
+  <h5>1. Data Handling with Pandas</h5>
+  <p>
+    Pandas is used for data manipulation and analysis. It provides data structures like Series and DataFrame.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+import pandas as pd
+
+# Create a DataFrame
+data = {'Name': ['Alice', 'Bob', 'Charlie'],
+        'Age': [25, 30, 35],
+        'Salary': [50000, 60000, 70000]}
+df = pd.DataFrame(data)
+
+# View DataFrame
+print(df)
+
+# Basic statistics
+print(df.describe())
+  </code></pre>
+
+  <h5>2. Numerical Computation with NumPy</h5>
+  <p>
+    NumPy provides fast and efficient numerical operations on arrays and matrices.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+import numpy as np
+
+# Create arrays
+arr1 = np.array([1, 2, 3])
+arr2 = np.array([4, 5, 6])
+
+# Element-wise operations
+print(arr1 + arr2)
+print(np.dot(arr1, arr2))  # Dot product
+  </code></pre>
+
+  <h5>3. Data Visualization with Matplotlib & Seaborn</h5>
+  <p>
+    These libraries help visualize data using plots, charts, and graphs.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+# Sample data
+ages = [25, 30, 35, 40, 45]
+salaries = [50000, 60000, 70000, 80000, 90000]
+
+# Line plot using matplotlib
+plt.plot(ages, salaries, marker='o')
+plt.title('Age vs Salary')
+plt.xlabel('Age')
+plt.ylabel('Salary')
+plt.show()
+
+# Histogram using seaborn
+sns.histplot(salaries, bins=5, kde=True)
+plt.show()
+  </code></pre>
+
+  <h5>4. Machine Learning with scikit-learn</h5>
+  <p>
+    Scikit-learn is a library for machine learning in Python. It supports supervised and unsupervised learning algorithms.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+from sklearn.linear_model import LinearRegression
+import numpy as np
+
+# Sample data
+X = np.array([[25], [30], [35], [40], [45]])  # Age
+y = np.array([50000, 60000, 70000, 80000, 90000])  # Salary
+
+# Train model
+model = LinearRegression()
+model.fit(X, y)
+
+# Predict salary for age 50
+predicted_salary = model.predict([[50]])
+print(predicted_salary)
+  </code></pre>
+
+  <h5>5. Data Cleaning & Preprocessing</h5>
+  <p>
+    Python provides tools to handle missing values, encode categorical data, and normalize/scale data.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+# Handling missing values
+df['Age'].fillna(df['Age'].mean(), inplace=True)
+
+# Encoding categorical data
+df['Gender'] = df['Gender'].map({'Male': 0, 'Female': 1})
+
+# Normalization
+from sklearn.preprocessing import MinMaxScaler
+scaler = MinMaxScaler()
+df[['Age', 'Salary']] = scaler.fit_transform(df[['Age', 'Salary']])
+  </code></pre>
+
+  <h5>6. Working with Files</h5>
+  <p>
+    Python can read and write data from CSV, Excel, JSON, and other formats.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+# Reading CSV
+df = pd.read_csv('data.csv')
+
+# Writing CSV
+df.to_csv('output.csv', index=False)
+  </code></pre>
+          </div>
+
+          <!-- R -->
+          <div id="r" class="sub-tab-content">
+            <h4>R for Data Science</h4>
+  <p>
+    R is a programming language and environment specifically designed for statistical computing and graphics. 
+    It is widely used for data analysis, statistical modeling, and visualization.
+  </p>
+
+  <h5>1. Data Structures in R</h5>
+  <p>
+    R provides various data structures: vectors, lists, matrices, data frames, and factors to store and manipulate data.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+# Vector
+ages <- c(25, 30, 35, 40)
+
+# Data Frame
+data <- data.frame(
+  Name = c("Alice", "Bob", "Charlie"),
+  Age = c(25, 30, 35),
+  Salary = c(50000, 60000, 70000)
+)
+
+# View data
+print(data)
+summary(data)
+  </code></pre>
+
+  <h5>2. Data Manipulation with dplyr</h5>
+  <p>
+    dplyr is a package for data manipulation, including filtering, selecting, grouping, and summarizing data.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+library(dplyr)
+
+# Filter rows where Age > 30
+filtered_data <- filter(data, Age > 30)
+
+# Select columns
+selected_data <- select(data, Name, Salary)
+
+# Group by and summarize
+summary_data <- data %>%
+  group_by(Age) %>%
+  summarise(AverageSalary = mean(Salary))
+
+print(summary_data)
+  </code></pre>
+
+  <h5>3. Data Visualization with ggplot2</h5>
+  <p>
+    ggplot2 is a powerful R package for creating detailed and customizable plots.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+library(ggplot2)
+
+# Scatter plot
+ggplot(data, aes(x = Age, y = Salary)) +
+  geom_point() +
+  geom_line() +
+  ggtitle("Age vs Salary") +
+  xlab("Age") +
+  ylab("Salary")
+  </code></pre>
+
+  <h5>4. Statistical Analysis</h5>
+  <p>
+    R provides built-in functions for descriptive and inferential statistics, including mean, median, standard deviation, regression, and hypothesis testing.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+# Mean and median
+mean_salary <- mean(data$Salary)
+median_salary <- median(data$Salary)
+
+# Linear regression
+model <- lm(Salary ~ Age, data = data)
+summary(model)
+  </code></pre>
+
+  <h5>5. Machine Learning with caret</h5>
+  <p>
+    The caret package in R provides a unified interface to train, test, and validate machine learning models.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+library(caret)
+
+# Sample data
+X <- data.frame(Age = c(25, 30, 35, 40, 45))
+y <- c(50000, 60000, 70000, 80000, 90000)
+
+# Linear regression model
+model <- train(X, y, method = "lm")
+predicted <- predict(model, data.frame(Age = 50))
+print(predicted)
+  </code></pre>
+
+  <h5>6. Working with Files</h5>
+  <p>
+    R can read and write data from CSV, Excel, JSON, and other formats.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+# Read CSV
+data <- read.csv("data.csv")
+
+# Write CSV
+write.csv(data, "output.csv", row.names = FALSE)
+  </code></pre>
+          </div>
+
+          <!-- SQL -->
+          <div id="sql" class="sub-tab-content">
+            <h4>SQL for Data Science</h4>
+  <p>
+    SQL (Structured Query Language) is used to interact with relational databases. It allows data querying, manipulation, and analysis for Data Science tasks.
+  </p>
+
+  <h5>1. Creating and Managing Databases & Tables</h5>
+  <p>
+    Databases store structured data, and tables organize data into rows and columns.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+-- Create database
+CREATE DATABASE sales_db;
+
+-- Use database
+USE sales_db;
+
+-- Create table
+CREATE TABLE employees (
+  employee_id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100),
+  age INT,
+  department VARCHAR(50),
+  salary DECIMAL(10,2)
+);
+  </code></pre>
+
+  <h5>2. Inserting Data</h5>
+  <p>
+    SQL INSERT command is used to add rows into a table.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+INSERT INTO employees (name, age, department, salary)
+VALUES ('Alice', 28, 'HR', 50000),
+       ('Bob', 32, 'IT', 70000),
+       ('Charlie', 26, 'Finance', 60000);
+  </code></pre>
+
+  <h5>3. Querying Data</h5>
+  <p>
+    SELECT statements retrieve data from tables, optionally using WHERE, ORDER BY, and LIMIT.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+-- Select all rows
+SELECT * FROM employees;
+
+-- Select specific columns
+SELECT name, salary FROM employees;
+
+-- Filter rows
+SELECT * FROM employees WHERE age > 30;
+
+-- Order by salary descending
+SELECT * FROM employees ORDER BY salary DESC;
+  </code></pre>
+
+  <h5>4. Aggregations & Grouping</h5>
+  <p>
+    Aggregation functions summarize data, often combined with GROUP BY for grouping.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+-- Average salary
+SELECT AVG(salary) AS avg_salary FROM employees;
+
+-- Total employees per department
+SELECT department, COUNT(*) AS total FROM employees
+GROUP BY department;
+  </code></pre>
+
+  <h5>5. Joins</h5>
+  <p>
+    Combine data from multiple tables using INNER JOIN, LEFT JOIN, RIGHT JOIN, and FULL OUTER JOIN.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+-- Assume another table
+CREATE TABLE departments (
+  dept_id INT PRIMARY KEY,
+  dept_name VARCHAR(50)
+);
+
+-- Inner join example
+SELECT e.name, e.salary, d.dept_name
+FROM employees e
+INNER JOIN departments d ON e.department = d.dept_name;
+  </code></pre>
+
+  <h5>6. Subqueries</h5>
+  <p>
+    Subqueries allow nesting queries to filter or compute values dynamically.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+-- Employees with salary above average
+SELECT name, salary
+FROM employees
+WHERE salary > (SELECT AVG(salary) FROM employees);
+  </code></pre>
+
+  <h5>7. Views</h5>
+  <p>
+    Views are virtual tables that store a query for repeated use.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+CREATE VIEW high_salary_employees AS
+SELECT name, salary FROM employees
+WHERE salary > 60000;
+
+SELECT * FROM high_salary_employees;
+  </code></pre>
+
+  <h5>8. Indexes</h5>
+  <p>
+    Indexes improve query performance on frequently accessed columns.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+CREATE INDEX idx_employee_name ON employees(name);
+  </code></pre>
+
+  <h5>9. Transactions</h5>
+  <p>
+    Transactions ensure data consistency using COMMIT and ROLLBACK.
+  </p>
+  <h5>Code Example:</h5>
+  <pre><code>
+START TRANSACTION;
+UPDATE employees SET salary = salary + 5000 WHERE department = 'IT';
+COMMIT;
+-- Or ROLLBACK to cancel
+  </code></pre>
+
+  <h5>10. Backup & Restore</h5>
+  <p>
+    Use database tools (like mysqldump) to backup and restore data.
+  </p>
+  <h5>Code Example (CLI):</h5>
+  <pre><code>
+-- Backup
+mysqldump -u root -p sales_db > sales_db_backup.sql
+
+-- Restore
+mysql -u root -p sales_db < sales_db_backup.sql
+  </code></pre>
+          </div>
+
+          <!-- Tableau / Power BI -->
+          <div id="bi-tools" class="sub-tab-content">
+            <h4>BI Tools for Data Science</h4>
+  <p>
+    Business Intelligence (BI) tools help visualize, analyze, and report data efficiently for decision-making. Common BI tools include Power BI, Tableau, and QlikView.
+  </p>
+
+  <h5>1. Power BI</h5>
+  <p>
+    Power BI is a Microsoft tool that transforms raw data into interactive dashboards and reports. It supports data modeling, DAX calculations, and integration with multiple data sources.
+  </p>
+  <h5>Usage Example:</h5>
+  <pre><code>
+-- Load data from Excel or SQL Server
+-- Create relationships between tables
+-- Build dashboards with visuals: charts, slicers, KPIs
+-- Publish report to Power BI Service for sharing
+  </code></pre>
+
+  <h5>2. Tableau</h5>
+  <p>
+    Tableau is a visualization tool that allows drag-and-drop creation of dashboards. It connects to databases, spreadsheets, and cloud data for interactive analytics.
+  </p>
+  <h5>Usage Example:</h5>
+  <pre><code>
+-- Connect to data source (Excel, SQL, or CSV)
+-- Create worksheets with charts (bar, line, pie)
+-- Use filters, parameters, and calculated fields
+-- Combine worksheets into dashboards for insights
+  </code></pre>
+
+  <h5>3. QlikView / Qlik Sense</h5>
+  <p>
+    QlikView (and Qlik Sense) provides associative data modeling and visualization capabilities. Users can explore data dynamically and discover hidden relationships.
+  </p>
+  <h5>Usage Example:</h5>
+  <pre><code>
+-- Load data from multiple sources
+-- Create visualizations like KPI, tables, and graphs
+-- Use associative search to filter and drill down data
+-- Share apps and dashboards with teams
+  </code></pre>
+
+  <h5>4. Other BI Tools</h5>
+  <p>
+    - Google Data Studio: Free, cloud-based reporting tool for Google ecosystem.  
+    - Looker: Cloud-based analytics platform with SQL-based modeling.  
+    - SAP BusinessObjects: Enterprise BI reporting and analytics solution.
+  </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Core Skills -->
+      <div id="core-skills" class="tab-content">
+        <h3>Core Skills</h3>
+        <ul>
+          <li>Data Collection, Cleaning, and Preprocessing</li>
+          <li>Statistical Analysis and Hypothesis Testing</li>
+          <li>Data Visualization (Matplotlib, Seaborn, ggplot2, Tableau, Power BI)</li>
+          <li>Machine Learning & Predictive Modeling</li>
+          <li>Big Data Tools (Hadoop, Spark)</li>
+          <li>SQL and NoSQL Database Management</li>
+          <li>Python & R Programming</li>
+          <li>Understanding Business Metrics and KPIs</li>
+          <li>Cloud Platforms for Analytics (AWS, GCP, Azure)</li>
+        </ul>
+      </div>
+
+      <!-- Career -->
+      <div id="career" class="tab-content">
+        <h3>Career Opportunities</h3>
+        <ul>
+          <li>Data Scientist</li>
+          <li>Data Analyst</li>
+          <li>Machine Learning Engineer</li>
+          <li>Business Intelligence Analyst</li>
+          <li>Big Data Engineer</li>
+          <li>AI/ML Researcher</li>
+          <li>Cloud Data Engineer</li>
+        </ul>
+
+        <h3>Internship Opportunities</h3>
+        <ul>
+          <li>Data Science Internship at IT companies</li>
+          <li>Business Analytics Internship</li>
+          <li>Machine Learning Project Internship</li>
+          <li>Data Visualization Internship</li>
+          <li>Internship at GSR Technologicals</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+</div>

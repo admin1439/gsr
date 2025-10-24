@@ -1,0 +1,357 @@
+<div class="content-body">
+  <section class="content-section mobile-app-section two-column-layout">
+    <!-- Left: Tabs -->
+    <div class="tabs-list">
+      <button class="tab-btn active" onclick="showTabContent('overview')">Overview</button>
+      <button class="tab-btn" onclick="showTabContent('technologies')">Key Technologies</button>
+      <button class="tab-btn" onclick="showTabContent('core-skills')">Core Skills</button>
+      <button class="tab-btn" onclick="showTabContent('career')">Career Opportunities</button>
+    </div>
+
+    <!-- Right: Tab Content -->
+    <div class="tab-contents">
+
+      <!-- Overview -->
+      <div id="overview" class="tab-content active">
+        <h3>Mobile App Development Overview</h3>
+        <p>
+          Mobile app development is the process of creating software applications that run on mobile devices like smartphones and tablets. It involves designing, developing, testing, and deploying apps on platforms such as Android and iOS.
+        </p>
+        <ul>
+          <li>Native Development: Apps built specifically for Android or iOS</li>
+          <li>Cross-Platform Development: Apps built to run on multiple platforms (Flutter, React Native)</li>
+          <li>UI/UX Design: User interface and experience considerations</li>
+          <li>Backend Integration: APIs, databases, and cloud services</li>
+        </ul>
+      </div>
+
+      <!-- Key Technologies -->
+      <div id="technologies" class="tab-content">
+        <h3 class="tab-heading">Key Technologies</h3>
+
+        <!-- Sub-tabs -->
+        <div class="sub-tabs">
+          <button class="sub-tab-btn active" onclick="showSubTab('android')">Android</button>
+          <button class="sub-tab-btn" onclick="showSubTab('ios')">iOS</button>
+          <button class="sub-tab-btn" onclick="showSubTab('flutter')">Flutter</button>
+          <button class="sub-tab-btn" onclick="showSubTab('react-native')">React Native</button>
+        </div>
+
+        <!-- Sub-tab contents -->
+        <div class="sub-tab-content-area">
+
+          <!-- Android -->
+          <div id="android" class="sub-tab-content active">
+            <h4>Android</h4>
+
+<h5>Theory:</h5>
+<p>
+Android mobile app development is the process of creating applications for devices running the Android operating system. Android is an open-source platform based on Linux, primarily designed for smartphones and tablets, but also supports wearables, TVs, and other smart devices. Development involves designing user interfaces, writing code, integrating APIs, testing functionality, and optimizing performance for different device configurations and screen sizes.
+</p>
+
+<h5>Key Concepts:</h5>
+<ul>
+  <li><b>Programming Languages:</b> 
+    <p>Java was the original language for Android apps, while Kotlin is now the preferred modern language. Both are fully supported by Android Studio.</p>
+  </li>
+  <li><b>Android Studio:</b> 
+    <p>The official Integrated Development Environment (IDE) for Android development. It provides code editing, debugging, emulators, and build tools.</p>
+  </li>
+  <li><b>Android Architecture Components:</b>
+    <p>Components like ViewModel, LiveData, Room, and Navigation help manage app lifecycle, data persistence, and navigation in a structured way.</p>
+  </li>
+  <li><b>UI Design:</b>
+    <p>Layouts are created using XML or Jetpack Compose. Material Design guidelines help create consistent, user-friendly interfaces with components like buttons, lists, cards, and navigation drawers.</p>
+  </li>
+  <li><b>Activities and Fragments:</b>
+    <p>Activities represent individual screens in an app, while fragments are reusable UI portions that can be combined in activities for flexible layouts.</p>
+  </li>
+  <li><b>Intents:</b>
+    <p>Used to navigate between screens or communicate with other apps. Includes explicit intents (internal navigation) and implicit intents (external communication).</p>
+  </li>
+  <li><b>Data Storage:</b>
+    <p>Options include SharedPreferences (simple key-value storage), SQLite databases, and Room persistence library for structured, efficient local data storage.</p>
+  </li>
+  <li><b>APIs & Networking:</b>
+    <p>Android apps often connect to REST APIs or cloud services using libraries like Retrofit or Volley. Firebase can also be used for backend services like authentication, database, and notifications.</p>
+  </li>
+  <li><b>Background Tasks:</b>
+    <p>Services, WorkManager, and JobScheduler handle tasks like syncing data, downloading content, or running periodic jobs without blocking the UI.</p>
+  </li>
+  <li><b>Testing:</b>
+    <p>Unit testing with JUnit, UI testing with Espresso, and integration testing ensure app quality and stability across devices.</p>
+  </li>
+  <li><b>Performance Optimization:</b>
+    <p>Optimizing memory usage, battery consumption, network calls, and UI rendering is critical for smooth user experience.</p>
+  </li>
+</ul>
+
+<h5>Popular Tools & Libraries:</h5>
+<ul>
+  <li>Android Studio (IDE)</li>
+  <li>Kotlin and Java (Programming Languages)</li>
+  <li>Jetpack Libraries: LiveData, ViewModel, Navigation, Room</li>
+  <li>Retrofit / Volley (Networking)</li>
+  <li>Glide / Picasso (Image Loading)</li>
+  <li>Firebase (Authentication, Analytics, Realtime Database, Cloud Messaging)</li>
+  <li>JUnit, Espresso (Testing)</li>
+  <li>Gradle (Build Automation)</li>
+</ul>
+
+<h5>Android App Components:</h5>
+<ul>
+  <li><b>Activities:</b> Represent a single screen with UI elements.</li>
+  <li><b>Fragments:</b> Reusable components within activities.</li>
+  <li><b>Services:</b> Background tasks without UI.</li>
+  <li><b>Broadcast Receivers:</b> Handle system-wide messages/events.</li>
+  <li><b>Content Providers:</b> Share data between apps securely.</li>
+</ul>
+
+<h5>Example Workflow for Android App Development:</h5>
+<p>
+1. Install Android Studio and set up the development environment.<br>
+2. Create a new project with a package name, minimum SDK, and template activity.<br>
+3. Design the app UI using XML layouts or Jetpack Compose.<br>
+4. Write business logic using Kotlin or Java, integrating required APIs and libraries.<br>
+5. Implement app navigation using activities, fragments, and intents.<br>
+6. Add data storage with SharedPreferences, SQLite, or Room.<br>
+7. Integrate testing (unit tests, UI tests) to ensure quality.<br>
+8. Optimize performance, memory usage, and UI responsiveness.<br>
+9. Build APK or AAB files for testing on emulators or real devices.<br>
+10. Iterate based on testing and user feedback until ready for release.
+</p>
+
+          </div>
+
+          <!-- iOS -->
+          <div id="ios" class="sub-tab-content">
+            <h4>iOS</h4>
+
+<h5>Theory:</h5>
+<p>
+iOS mobile app development is the process of creating applications for devices running Apple's iOS operating system, including iPhones, iPads, Apple Watch, and Apple TV. iOS development emphasizes performance, security, and a smooth user experience. Developers use Apple’s development tools, frameworks, and programming languages to design, code, test, and optimize apps for various device sizes and hardware.
+</p>
+
+<h5>Key Concepts:</h5>
+<ul>
+  <li><b>Programming Languages:</b> Swift is the modern, preferred language for iOS development, while Objective-C is the legacy language.</li>
+  <li><b>Xcode:</b> The official Integrated Development Environment (IDE) used for building iOS apps. It includes code editing, simulators, debugging, and interface design tools.</li>
+  <li><b>UIKit & SwiftUI:</b> Frameworks for building user interfaces. UIKit uses Storyboards and programmatic UI, while SwiftUI is a declarative UI framework.</li>
+  <li><b>View Controllers:</b> Manage the app’s screens and handle user interactions.</li>
+  <li><b>Navigation & Segues:</b> Handle transitions between screens and passing data between view controllers.</li>
+  <li><b>Data Storage:</b> Options include UserDefaults (simple key-value storage), Core Data (structured storage), and local files.</li>
+  <li><b>Networking & APIs:</b> Communicate with backend services using URLSession, Alamofire, or integrate Firebase for authentication, database, and notifications.</li>
+  <li><b>Background Tasks:</b> Handle long-running operations like fetching data, syncing, or processing tasks without blocking the UI using Background Modes or Combine framework.</li>
+  <li><b>Testing:</b> Unit testing with XCTest, UI testing, and integration testing ensure app stability and performance.</li>
+  <li><b>Performance Optimization:</b> Optimize memory usage, battery consumption, smooth animations, and responsiveness for a seamless user experience.</li>
+</ul>
+
+<h5>Popular Tools & Libraries:</h5>
+<ul>
+  <li>Xcode (IDE)</li>
+  <li>Swift and Objective-C (Programming Languages)</li>
+  <li>SwiftUI, UIKit (UI Frameworks)</li>
+  <li>Core Data, Realm (Data Storage)</li>
+  <li>Alamofire (Networking)</li>
+  <li>Firebase (Authentication, Analytics, Cloud Messaging)</li>
+  <li>XCTest (Testing)</li>
+  <li>CocoaPods / Swift Package Manager (Dependency Management)</li>
+</ul>
+
+<h5>iOS App Components:</h5>
+<ul>
+  <li><b>View Controllers:</b> Represent screens and manage UI components.</li>
+  <li><b>Views:</b> UI elements like labels, buttons, tables, and collection views.</li>
+  <li><b>App Delegate & Scene Delegate:</b> Handle app lifecycle events and scene management.</li>
+  <li><b>Services:</b> Background tasks and data handling services.</li>
+  <li><b>Notifications:</b> Local and push notifications for user engagement.</li>
+</ul>
+
+<h5>Example Workflow for iOS App Development:</h5>
+<p>
+1. Install Xcode and set up the development environment.<br>
+2. Create a new project and configure app settings (bundle ID, deployment target, device support).<br>
+3. Design the app UI using Storyboards, SwiftUI, or programmatically.<br>
+4. Write app logic using Swift or Objective-C and integrate APIs or libraries.<br>
+5. Implement navigation, data storage, and background tasks.<br>
+6. Add unit tests and UI tests using XCTest.<br>
+7. Optimize performance, memory usage, and battery efficiency.<br>
+8. Test the app on simulators and real devices.<br>
+9. Prepare the app for release and submit to the Apple App Store for distribution.
+</p>
+
+          </div>
+
+          <!-- Flutter -->
+          <div id="flutter" class="sub-tab-content">
+            <h4>Mobile App Development with Flutter</h4>
+
+<h5>Theory:</h5>
+<p>
+Flutter is an open-source UI toolkit developed by Google for building natively compiled applications for mobile, web, and desktop from a single codebase. It uses the Dart programming language and provides a fast, expressive way to design beautiful, high-performance apps for Android, iOS, and other platforms simultaneously.
+</p>
+
+<h5>Key Concepts:</h5>
+<ul>
+  <li><b>Single Codebase:</b> Write one codebase in Dart for multiple platforms, reducing development time and effort.</li>
+  <li><b>Widgets:</b> Everything in Flutter is a widget—UI components like buttons, text, images, lists, and layouts.</li>
+  <li><b>Hot Reload:</b> Enables developers to see changes instantly without restarting the app, speeding up development.</li>
+  <li><b>State Management:</b> Manages app data and UI updates efficiently. Popular options include Provider, Riverpod, Bloc, and GetX.</li>
+  <li><b>Material & Cupertino:</b> Prebuilt widgets for designing apps in Android Material Design or iOS Cupertino style.</li>
+  <li><b>Animations:</b> Flutter provides smooth animations and transitions using built-in animation libraries.</li>
+  <li><b>Packages & Plugins:</b> Flutter has a rich ecosystem of packages from pub.dev for networking, storage, Firebase integration, and more.</li>
+  <li><b>Testing:</b> Supports unit testing, widget testing, and integration testing for app quality assurance.</li>
+</ul>
+
+<h5>Popular Tools & Libraries:</h5>
+<ul>
+  <li>Flutter SDK (Framework & Tools)</li>
+  <li>Dart (Programming Language)</li>
+  <li>Android Studio / VS Code (IDE)</li>
+  <li>Provider, Bloc, Riverpod (State Management)</li>
+  <li>Firebase (Authentication, Realtime Database, Cloud Messaging)</li>
+  <li>Pub.dev Packages (Networking, UI Components, Analytics)</li>
+  <li>Flutter DevTools (Debugging & Performance)</li>
+</ul>
+
+<h5>Flutter App Components:</h5>
+<ul>
+  <li><b>Widgets:</b> Basic building blocks for UI like Text, Container, Row, Column, ListView, etc.</li>
+  <li><b>Stateful & Stateless Widgets:</b> Stateless widgets do not change state; stateful widgets maintain and update UI state.</li>
+  <li><b>Routes & Navigation:</b> Handles screen transitions using Navigator and named routes.</li>
+  <li><b>Animation Controllers:</b> Control smooth animations for UI components.</li>
+  <li><b>Packages:</b> Extend functionality using third-party or custom packages.</li>
+</ul>
+
+<h5>Example Workflow for Flutter App Development:</h5>
+<p>
+1. Install Flutter SDK and set up Android Studio or VS Code.<br>
+2. Create a new Flutter project.<br>
+3. Design the UI using widgets and layout structures.<br>
+4. Implement app logic in Dart, manage state using Provider, Bloc, or other state management tools.<br>
+5. Integrate APIs, Firebase services, or other packages as required.<br>
+6. Test the app using unit, widget, and integration tests.<br>
+7. Optimize app performance, animations, and responsiveness.<br>
+8. Run the app on Android and iOS simulators or real devices.<br>
+9. Build APK, AAB, or iOS IPA files for distribution.
+</p>
+
+          </div>
+
+          <!-- React Native -->
+          <div id="react-native" class="sub-tab-content">
+            <h4>Mobile App Development with React Native</h4>
+
+<h5>Theory:</h5>
+<p>
+React Native is an open-source framework developed by Facebook for building cross-platform mobile applications using JavaScript or TypeScript and the React library. It allows developers to write a single codebase for both Android and iOS platforms, while still rendering native UI components. React Native bridges the gap between web and mobile development, offering near-native performance with reusable components, making it highly efficient for large-scale app development.
+</p>
+
+<h5>Key Concepts:</h5>
+<ul>
+  <li><b>Single Codebase:</b> Write one set of code for multiple platforms (Android and iOS), reducing development time and maintenance effort.</li>
+  <li><b>Components:</b> Fundamental building blocks of the UI. Includes built-in components like View, Text, Image, Button, ScrollView, and FlatList, as well as custom reusable components.</li>
+  <li><b>JSX:</b> A syntax extension for JavaScript that allows writing UI elements in a syntax similar to HTML inside JavaScript files.</li>
+  <li><b>State & Props:</b> 
+    <ul>
+      <li><b>State:</b> Manages dynamic data within a component and updates the UI automatically when data changes.</li>
+      <li><b>Props:</b> Allow passing data from parent to child components for modular and reusable design.</li>
+    </ul>
+  </li>
+  <li><b>Navigation:</b> Handles screen transitions and app routing using libraries like React Navigation or React Native Navigation.</li>
+  <li><b>Styling:</b> Uses JavaScript-based styles similar to CSS, leveraging Flexbox for layout, responsive designs, and platform-specific styling.</li>
+  <li><b>Native Modules:</b> Provides access to device hardware features like camera, location, sensors, or Bluetooth, and allows writing custom native code if needed.</li>
+  <li><b>Hot Reload / Fast Refresh:</b> Instantly see code changes in the running app without full recompilation, which accelerates development.</li>
+  <li><b>State Management:</b> Efficiently manage app-wide state with libraries such as Redux, MobX, Recoil, or Context API.</li>
+  <li><b>Networking & APIs:</b> Fetch data from REST APIs or GraphQL endpoints using Axios, Fetch API, or Apollo Client.</li>
+  <li><b>Testing:</b> Ensure app quality using unit testing (Jest), component testing (React Test Renderer), and end-to-end testing (Detox, Appium).</li>
+  <li><b>Performance Optimization:</b> Optimize UI rendering, memory usage, animation smoothness, and reduce unnecessary re-renders for a seamless user experience.</li>
+</ul>
+
+<h5>Popular Tools & Libraries:</h5>
+<ul>
+  <li>React Native CLI / Expo CLI (Development Tools)</li>
+  <li>Node.js and npm / Yarn (Package Management)</li>
+  <li>JavaScript / TypeScript (Programming Languages)</li>
+  <li>React Navigation, React Native Navigation (Navigation)</li>
+  <li>Redux, MobX, Context API (State Management)</li>
+  <li>Axios, Fetch API, Apollo Client (Networking & API Integration)</li>
+  <li>Jest, Detox, Appium (Testing)</li>
+  <li>Expo SDK (Simplified builds, cross-platform APIs)</li>
+  <li>VS Code / Android Studio / Xcode (IDE & Emulator)</li>
+</ul>
+
+<h5>React Native App Components:</h5>
+<ul>
+  <li><b>View:</b> Container component for layouts and grouping UI elements.</li>
+  <li><b>Text:</b> Displays textual content.</li>
+  <li><b>Image:</b> Displays images from local or remote sources.</li>
+  <li><b>ScrollView / FlatList:</b> Scrollable views for content or lists.</li>
+  <li><b>Button / TouchableOpacity:</b> Interactive components for user actions.</li>
+  <li><b>TextInput:</b> Captures user input from forms or fields.</li>
+  <li><b>Custom Components:</b> Reusable UI blocks for modular app design.</li>
+  <li><b>Modal:</b> Displays content overlaying the current screen.</li>
+  <li><b>ActivityIndicator:</b> Shows loading spinners for asynchronous tasks.</li>
+</ul>
+
+<h5>Example Workflow for React Native App Development:</h5>
+<p>
+1. Install Node.js, React Native CLI or Expo CLI, and configure Android/iOS emulators or physical devices.<br>
+2. Create a new React Native project using CLI or Expo.<br>
+3. Design the UI using built-in and custom components with JSX.<br>
+4. Manage component state using Redux, MobX, Recoil, or Context API.<br>
+5. Implement navigation and routing with React Navigation or React Native Navigation.<br>
+6. Integrate APIs, databases, or third-party libraries for functionality.<br>
+7. Add unit tests, component tests, and end-to-end tests using Jest and Detox.<br>
+8. Optimize app performance, animations, and memory usage.<br>
+9. Test the app on Android and iOS simulators or physical devices.<br>
+10. Build Android APK/AAB and iOS IPA files for app store distribution.<br>
+11. Iterate based on testing and user feedback for improvements.
+</p>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Core Skills -->
+      <div id="core-skills" class="tab-content">
+        <h3>Core Skills</h3>
+        <ul>
+          <li>Proficiency in Android (Java/Kotlin) and iOS (Swift) development</li>
+          <li>Knowledge of cross-platform frameworks (Flutter, React Native)</li>
+          <li>UI/UX design principles and responsive layouts</li>
+          <li>API integration and backend connectivity</li>
+          <li>Understanding of mobile app lifecycle and performance optimization</li>
+          <li>Version control (Git/GitHub) and collaborative development</li>
+          <li>Debugging, testing, and deployment on app stores</li>
+          <li>Cloud integration (Firebase, AWS, Azure Mobile Services)</li>
+        </ul>
+      </div>
+
+      <!-- Career -->
+      <div id="career" class="tab-content">
+        <h3>Career Opportunities</h3>
+        <ul>
+          <li>Android Developer</li>
+          <li>iOS Developer</li>
+          <li>Flutter Developer</li>
+          <li>React Native Developer</li>
+          <li>Mobile UI/UX Designer</li>
+          <li>Mobile App Tester / QA Engineer</li>
+          <li>Mobile Backend Developer</li>
+        </ul>
+
+        <h3>Internship Opportunities</h3>
+        <ul>
+          <li>Mobile App Development Internship at IT companies</li>
+          <li>Android/iOS App Internship</li>
+          <li>Flutter/React Native Cross-Platform Internship</li>
+          <li>UI/UX Mobile Design Internship</li>
+          <li>Internship at GSR Technologicals</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+</div>

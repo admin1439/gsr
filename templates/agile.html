@@ -1,0 +1,222 @@
+<div class="content-body">
+  <section class="content-section agile-section two-column-layout">
+    <!-- Left: Tabs -->
+    <div class="tabs-list">
+      <button class="tab-btn active" onclick="showTabContent('overview')">Overview</button>
+      <button class="tab-btn" onclick="showTabContent('technologies')">Key Tools</button>
+      <button class="tab-btn" onclick="showTabContent('core-skills')">Core Skills</button>
+      <button class="tab-btn" onclick="showTabContent('career')">Career Opportunities</button>
+    </div>
+
+    <!-- Right: Tab Content -->
+    <div class="tab-contents">
+
+      <!-- Overview -->
+      <div id="overview" class="tab-content active">
+        <h3>Agile & Project Management Overview</h3>
+        <p>
+          Agile is a methodology for iterative and incremental project management, focusing on collaboration, flexibility, and customer feedback.
+          Project management involves planning, executing, and closing projects efficiently while meeting objectives and deadlines.
+        </p>
+        <ul>
+          <li>Scrum, Kanban, Lean, and other Agile frameworks</li>
+          <li>Planning, monitoring, and reporting project progress</li>
+          <li>Risk management and quality assurance</li>
+          <li>Team collaboration and stakeholder communication</li>
+        </ul>
+      </div>
+
+      <!-- Key Tools -->
+      <div id="technologies" class="tab-content">
+        <h3 class="tab-heading">Key Tools & Technologies</h3>
+
+        <!-- Sub-tabs -->
+        <div class="sub-tabs">
+          <button class="sub-tab-btn active" onclick="showSubTab('jira')">Jira</button>
+          <button class="sub-tab-btn" onclick="showSubTab('trello')">Trello</button>
+          <button class="sub-tab-btn" onclick="showSubTab('asana')">Asana</button>
+          <button class="sub-tab-btn" onclick="showSubTab('msproject')">Microsoft Project</button>
+        </div>
+
+        <!-- Sub-tab contents -->
+        <div class="sub-tab-content-area">
+
+          <!-- Jira -->
+          <div id="jira" class="sub-tab-content active">
+            <h4>Jira</h4>
+  <h5>Theory:</h5>
+  <p>
+    Jira is a popular project management and issue-tracking tool widely used in Agile environments.
+    It helps teams plan, track, and manage software development projects efficiently. 
+    Jira supports Scrum, Kanban, and custom workflows for tasks, bugs, user stories, and sprints.
+  </p>
+
+  <h5>Key Features:</h5>
+  <ul>
+    <li>Project tracking using boards (Scrum/Kanban)</li>
+    <li>Issue types: Task, Bug, Story, Epic</li>
+    <li>Sprint planning and backlog management</li>
+    <li>Custom workflows and automation rules</li>
+    <li>Reports: Burndown charts, velocity charts, progress tracking</li>
+    <li>Integration with Confluence, Git, Bitbucket, Slack, and other tools</li>
+  </ul>
+
+  <h5>Practical Example:</h5>
+  <ol>
+    <li>Create a new project in Jira (Scrum or Kanban template)</li>
+    <li>Add issues: tasks, bugs, stories, assign to team members</li>
+    <li>Plan a sprint: select issues from backlog and set sprint duration</li>
+    <li>Track progress using the board and reports</li>
+    <li>Close sprint and review completed tasks</li>
+  </ol>
+
+  <h5>Benefits:</h5>
+  <ul>
+    <li>Improves team collaboration and visibility of tasks</li>
+    <li>Helps manage Agile projects effectively</li>
+    <li>Provides insights into team performance and bottlenecks</li>
+    <li>Supports scaling Agile for multiple teams</li>
+  </ul>
+          </div>
+
+          <!-- Trello -->
+          <div id="trello" class="sub-tab-content">
+            <h4>Trello</h4>
+  <h5>Theory:</h5>
+  <p>
+    Trello is a visual project management and collaboration tool based on the Kanban methodology.
+    It allows teams to organize tasks, track progress, and manage workflows using boards, lists, and cards.
+    Trello is flexible, easy to use, and suitable for Agile and non-Agile projects alike.
+  </p>
+
+  <h5>Key Features:</h5>
+  <ul>
+    <li>Boards – Represent projects</li>
+    <li>Lists – Represent stages or categories</li>
+    <li>Cards – Represent tasks or items</li>
+    <li>Checklists, labels, due dates, and attachments</li>
+    <li>Collaboration – Assign members, comments, mentions</li>
+    <li>Integrations – Slack, Jira, GitHub, Google Drive, etc.</li>
+    <li>Power-Ups – Add advanced functionality like calendar view, automation, analytics</li>
+  </ul>
+
+  <h5>Practical Example:</h5>
+  <ol>
+    <li>Create a new board for a project</li>
+    <li>Add lists for stages (e.g., To Do, In Progress, Done)</li>
+    <li>Create cards for tasks and assign team members</li>
+    <li>Move cards across lists as tasks progress</li>
+    <li>Use checklists, due dates, and attachments to manage details</li>
+    <li>Use Power-Ups for automation or additional reporting</li>
+  </ol>
+
+  <h5>Benefits:</h5>
+  <ul>
+    <li>Easy-to-use visual task tracking</li>
+    <li>Improves team collaboration and accountability</li>
+    <li>Flexible for different project types</li>
+    <li>Supports remote and distributed teams</li>
+  </ul>
+          </div>
+
+          <!-- Asana -->
+          <div id="asana" class="sub-tab-content">
+            <h4>Asana</h4>
+  <h5>Theory:</h5>
+  <p>
+    Asana is a cloud-based project management tool designed to help teams organize, track, and manage their work. 
+    It supports task management, workflow automation, and team collaboration for Agile and traditional project methodologies.
+  </p>
+  <h5>Key Features:</h5>
+  <ul>
+    <li>Task creation and assignment</li>
+    <li>Projects & Workspaces for organizing work</li>
+    <li>Timelines and Gantt charts</li>
+    <li>Task dependencies and priorities</li>
+    <li>Team collaboration with comments, attachments, and mentions</li>
+    <li>Reporting dashboards and analytics</li>
+    <li>Integrations with Slack, Jira, Google Drive, etc.</li>
+  </ul>
+  <h5>Benefits:</h5>
+  <ul>
+    <li>Improves team productivity and accountability</li>
+    <li>Visualizes project progress and task status</li>
+    <li>Supports Agile, Scrum, and Kanban workflows</li>
+    <li>Reduces miscommunication through centralized updates</li>
+    <li>Flexible for small teams to large organizations</li>
+  </ul>
+          </div>
+
+          <!-- Microsoft Project -->
+          <div id="msproject" class="sub-tab-content">
+            <h4>Microsoft Project</h4>
+  <h5>Theory:</h5>
+  <p>
+    Microsoft Project is a project management software developed by Microsoft to assist project managers 
+    in planning, scheduling, resource allocation, and tracking project progress. 
+    It is widely used for both traditional Waterfall and Agile project management approaches.
+  </p>
+  <h5>Key Features:</h5>
+  <ul>
+    <li>Task creation, assignment, and scheduling</li>
+    <li>Gantt charts and timelines for project visualization</li>
+    <li>Resource management and allocation</li>
+    <li>Tracking project progress with baselines and milestones</li>
+    <li>Project budgeting and cost management</li>
+    <li>Integration with Microsoft Teams, SharePoint, and Office 365</li>
+    <li>Customizable reports and dashboards</li>
+  </ul>
+  <h5>Benefits:</h5>
+  <ul>
+    <li>Helps manage complex projects efficiently</li>
+    <li>Tracks time, resources, and project costs</li>
+    <li>Improves collaboration and communication among teams</li>
+    <li>Supports planning for multiple projects simultaneously</li>
+    <li>Facilitates decision-making through reporting and analytics</li>
+  </ul>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Core Skills -->
+      <div id="core-skills" class="tab-content">
+        <h3>Core Skills</h3>
+        <ul>
+          <li>Understanding Agile principles (Scrum, Kanban, Lean)</li>
+          <li>Project planning, scheduling, and resource management</li>
+          <li>Risk assessment and mitigation strategies</li>
+          <li>Team collaboration and communication</li>
+          <li>Task prioritization and backlog management</li>
+          <li>Tracking KPIs and project metrics</li>
+          <li>Stakeholder engagement and reporting</li>
+          <li>Knowledge of Agile tools and software</li>
+        </ul>
+      </div>
+
+      <!-- Career -->
+      <div id="career" class="tab-content">
+        <h3>Career Opportunities</h3>
+        <ul>
+          <li>Project Manager</li>
+          <li>Scrum Master</li>
+          <li>Agile Coach</li>
+          <li>Product Owner</li>
+          <li>Program Manager</li>
+          <li>Business Analyst</li>
+          <li>Project Coordinator</li>
+        </ul>
+
+        <h3>Internship Opportunities</h3>
+        <ul>
+          <li>Agile Project Management Internship</li>
+          <li>Scrum Master Assistant Internship</li>
+          <li>Product Management Internship</li>
+          <li>Project Planning & Coordination Internship</li>
+          <li>Internship at GSR Technologicals</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+</div>

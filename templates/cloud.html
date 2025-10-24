@@ -1,0 +1,368 @@
+<div class="content-body">
+  <section class="content-section cloud-section two-column-layout">
+    <!-- Left: Tabs -->
+    <div class="tabs-list">
+      <button class="tab-btn active" onclick="showTabContent('overview')">Overview</button>
+      <button class="tab-btn" onclick="showTabContent('technologies')">Key Technologies</button>
+      <button class="tab-btn" onclick="showTabContent('core-skills')">Core Skills</button>
+      <button class="tab-btn" onclick="showTabContent('career')">Career Opportunities</button>
+    </div>
+
+    <!-- Right: Tab Content -->
+    <div class="tab-contents">
+
+      <!-- Overview -->
+      <div id="overview" class="tab-content active">
+        <h3>Cloud Computing Overview</h3>
+        <p>
+          Cloud Computing delivers computing services—including servers, storage, databases, networking, software, and analytics—over the internet (“the cloud”) to offer faster innovation, flexible resources, and economies of scale.
+        </p>
+        <p>
+          Key benefits include:
+        </p>
+        <ul>
+          <li>On-demand access to computing resources</li>
+          <li>Scalability and elasticity</li>
+          <li>Cost-effective pay-as-you-go model</li>
+          <li>High availability and disaster recovery</li>
+          <li>Support for global collaboration and remote work</li>
+        </ul>
+      </div>
+
+      <!-- Key Technologies -->
+      <div id="technologies" class="tab-content">
+        <h3 class="tab-heading">Key Technologies</h3>
+
+        <!-- Sub-tabs -->
+        <div class="sub-tabs">
+          <button class="sub-tab-btn active" onclick="showSubTab('iaas')">IaaS</button>
+          <button class="sub-tab-btn" onclick="showSubTab('paas')">PaaS</button>
+          <button class="sub-tab-btn" onclick="showSubTab('saas')">SaaS</button>
+          <button class="sub-tab-btn" onclick="showSubTab('cloud-platforms')">Cloud Platforms</button>
+        </div>
+
+        <!-- Sub-tab contents -->
+        <div class="sub-tab-content-area">
+
+          <!-- IaaS -->
+          <div id="iaas" class="sub-tab-content active">
+            <h4>IaaS – Infrastructure as a Service</h4>
+  <p>
+    IaaS is a form of cloud computing that provides virtualized computing resources over the internet. 
+    It allows businesses to rent infrastructure such as servers, storage, and networking instead of purchasing physical hardware.
+  </p>
+
+  <h5>1. Overview</h5>
+  <p>
+    IaaS delivers fundamental IT resources like virtual machines, storage, and networking on-demand. 
+    Users can install and manage their own operating systems, applications, and middleware.
+  </p>
+
+  <h5>2. Key Features</h5>
+  <p>
+    <ul>
+      <li>Scalable computing resources based on demand</li>
+      <li>Pay-as-you-go pricing model</li>
+      <li>High availability and disaster recovery options</li>
+      <li>Virtualization for efficient resource usage</li>
+      <li>Network and security management tools</li>
+    </ul>
+  </p>
+
+  <h5>3. Advantages</h5>
+  <p>
+    <ul>
+      <li>Cost savings by avoiding physical hardware purchase</li>
+      <li>Flexibility to scale resources up or down</li>
+      <li>Rapid deployment of applications and services</li>
+      <li>Access to enterprise-grade infrastructure</li>
+    </ul>
+  </p>
+
+  <h5>4. Popular IaaS Providers</h5>
+  <p>
+    <ul>
+      <li><b>Amazon Web Services (AWS) EC2:</b> Offers scalable virtual servers, storage, and networking.</li>
+      <li><b>Microsoft Azure:</b> Provides virtual machines, storage accounts, and virtual networks.</li>
+      <li><b>Google Cloud Platform (GCP):</b> Offers Compute Engine VMs and persistent storage.</li>
+      <li><b>IBM Cloud:</b> Virtual servers, block storage, and networking solutions.</li>
+      <li><b>Oracle Cloud Infrastructure:</b> Provides bare metal and virtual machines with high performance.</li>
+    </ul>
+  </p>
+
+  <h5>5. Use Cases</h5>
+  <p>
+    <ul>
+      <li>Hosting websites and web applications</li>
+      <li>Disaster recovery and backup</li>
+      <li>High-performance computing (HPC)</li>
+      <li>Test and development environments</li>
+      <li>Big data analysis and storage</li>
+    </ul>
+  </p>
+
+  <h5>6. Security Considerations</h5>
+  <p>
+    While IaaS providers manage physical infrastructure security, users are responsible for:
+    <ul>
+      <li>Securing virtual machines</li>
+      <li>Managing network configurations and firewalls</li>
+      <li>Applying OS and application patches</li>
+      <li>Implementing identity and access management (IAM)</li>
+    </ul>
+  </p>
+          </div>
+
+          <!-- PaaS -->
+          <div id="paas" class="sub-tab-content">
+            <h4>PaaS – Platform as a Service</h4>
+  <p>
+    PaaS provides a cloud platform and environment to allow developers to build applications and services over the internet 
+    without managing the underlying infrastructure like servers, storage, or networking.
+  </p>
+
+  <h5>1. Overview</h5>
+  <p>
+    PaaS offers pre-configured development tools, database management, runtime environments, and middleware. 
+    Developers can focus on coding and deploying applications while the cloud provider manages the infrastructure.
+  </p>
+
+  <h5>2. Key Features</h5>
+  <p>
+    <ul>
+      <li>Development frameworks and tools integrated</li>
+      <li>Database and storage management</li>
+      <li>Application hosting and runtime environment</li>
+      <li>Scalability and load balancing</li>
+      <li>Automatic updates and security management</li>
+    </ul>
+  </p>
+
+  <h5>3. Advantages</h5>
+  <p>
+    <ul>
+      <li>Reduces infrastructure management tasks</li>
+      <li>Speeds up application development and deployment</li>
+      <li>Supports multiple programming languages and frameworks</li>
+      <li>Pay-as-you-go pricing with scalable resources</li>
+    </ul>
+  </p>
+
+  <h5>4. Popular PaaS Providers</h5>
+  <p>
+    <ul>
+      <li><b>Google App Engine:</b> Supports automatic scaling and multiple programming languages.</li>
+      <li><b>Microsoft Azure App Service:</b> Hosts web apps, REST APIs, and mobile backends.</li>
+      <li><b>Heroku:</b> Developer-friendly PaaS with Git-based deployment.</li>
+      <li><b>IBM Cloud Foundry:</b> Offers cloud-native application runtime and microservices support.</li>
+      <li><b>Red Hat OpenShift:</b> Kubernetes-based PaaS for containerized applications.</li>
+    </ul>
+  </p>
+
+  <h5>5. Use Cases</h5>
+  <p>
+    <ul>
+      <li>Web and mobile application development</li>
+      <li>API development and deployment</li>
+      <li>Database-driven applications</li>
+      <li>Microservices and serverless applications</li>
+      <li>DevOps and CI/CD pipelines</li>
+    </ul>
+  </p>
+
+  <h5>6. Security Considerations</h5>
+  <p>
+    Users are responsible for application-level security, while providers manage infrastructure security:
+    <ul>
+      <li>Secure coding practices</li>
+      <li>Data encryption in transit and at rest</li>
+      <li>Access control and authentication mechanisms</li>
+      <li>Regular vulnerability testing of applications</li>
+    </ul>
+  </p>
+          </div>
+
+          <!-- SaaS -->
+          <div id="saas" class="sub-tab-content">
+            <h4>SaaS – Software as a Service</h4>
+  <p>
+    SaaS delivers software applications over the internet, eliminating the need for installation or maintenance on local devices. 
+    Users can access the software via web browsers or apps on a subscription basis.
+  </p>
+
+  <h5>1. Overview</h5>
+  <p>
+    SaaS applications are hosted and managed by the service provider, which handles updates, security, and infrastructure. 
+    Users focus only on using the application to perform their tasks.
+  </p>
+
+  <h5>2. Key Features</h5>
+  <p>
+    <ul>
+      <li>Accessible via internet browser or mobile apps</li>
+      <li>Subscription-based pricing</li>
+      <li>Automatic software updates and patches</li>
+      <li>Centralized data storage and backup</li>
+      <li>Multi-tenancy support (single instance for multiple users)</li>
+    </ul>
+  </p>
+
+  <h5>3. Advantages</h5>
+  <p>
+    <ul>
+      <li>No need for installation or hardware management</li>
+      <li>Scalable and flexible usage based on user needs</li>
+      <li>Reduces IT operational costs</li>
+      <li>Accessible from anywhere with an internet connection</li>
+      <li>Easy collaboration and data sharing</li>
+    </ul>
+  </p>
+
+  <h5>4. Popular SaaS Providers</h5>
+  <p>
+    <ul>
+      <li><b>Google Workspace:</b> Gmail, Docs, Sheets, Drive, and other productivity tools.</li>
+      <li><b>Microsoft 365:</b> Office apps (Word, Excel, PowerPoint) with cloud storage.</li>
+      <li><b>Salesforce:</b> Cloud-based CRM for managing customer relationships.</li>
+      <li><b>Slack:</b> Team communication and collaboration platform.</li>
+      <li><b>Dropbox:</b> Cloud file storage and sharing services.</li>
+    </ul>
+  </p>
+
+  <h5>5. Use Cases</h5>
+  <p>
+    <ul>
+      <li>Business productivity tools (emails, office apps)</li>
+      <li>Customer relationship management (CRM)</li>
+      <li>Collaboration and project management</li>
+      <li>Accounting and financial software</li>
+      <li>Marketing automation platforms</li>
+    </ul>
+  </p>
+
+  <h5>6. Security Considerations</h5>
+  <p>
+    SaaS providers manage infrastructure security, but users should focus on:
+    <ul>
+      <li>Strong authentication and access control</li>
+      <li>Data encryption and compliance</li>
+      <li>Regular backups and recovery plans</li>
+      <li>Monitoring user activity and account security</li>
+    </ul>
+  </p>
+          </div>
+
+          <!-- Cloud Platforms -->
+          <div id="cloud-platforms" class="sub-tab-content">
+            <h4>Cloud Platforms</h4>
+  <p>
+    Cloud platforms provide the infrastructure, tools, and services needed to build, deploy, and manage applications in the cloud.
+    They offer scalable resources, automation, and integration for modern cloud-based solutions.
+  </p>
+
+  <h5>1. Overview</h5>
+  <p>
+    Cloud platforms serve as a foundation for cloud computing services such as IaaS, PaaS, and SaaS. 
+    They provide virtualized resources, development frameworks, and management tools to facilitate application delivery.
+  </p>
+
+  <h5>2. Key Features</h5>
+  <p>
+    <ul>
+      <li>Scalable compute, storage, and networking resources</li>
+      <li>Integrated development and deployment tools</li>
+      <li>Monitoring, logging, and analytics services</li>
+      <li>Support for multi-cloud and hybrid-cloud architectures</li>
+      <li>Automation, orchestration, and container management</li>
+    </ul>
+  </p>
+
+  <h5>3. Advantages</h5>
+  <p>
+    <ul>
+      <li>Rapid provisioning of infrastructure and services</li>
+      <li>High availability and disaster recovery</li>
+      <li>Cost efficiency through pay-as-you-go models</li>
+      <li>Improved collaboration and resource sharing</li>
+      <li>Support for AI, ML, and big data processing</li>
+    </ul>
+  </p>
+
+  <h5>4. Popular Cloud Platforms</h5>
+  <p>
+    <ul>
+      <li><b>Amazon Web Services (AWS):</b> Leading cloud provider with compute (EC2), storage (S3), databases (RDS, DynamoDB), AI/ML, and developer tools.</li>
+      <li><b>Microsoft Azure:</b> Cloud services for virtual machines, databases, AI, analytics, DevOps, and hybrid-cloud solutions.</li>
+      <li><b>Google Cloud Platform (GCP):</b> Provides compute (Compute Engine), storage (Cloud Storage), AI/ML tools, and serverless services.</li>
+      <li><b>IBM Cloud:</b> Offers cloud infrastructure, AI services (Watson), containers, and hybrid cloud solutions.</li>
+      <li><b>Oracle Cloud:</b> Cloud infrastructure, databases, SaaS applications, and autonomous services.</li>
+    </ul>
+  </p>
+
+  <h5>5. Use Cases</h5>
+  <p>
+    <ul>
+      <li>Hosting web and mobile applications</li>
+      <li>Big data processing and analytics</li>
+      <li>AI and machine learning model deployment</li>
+      <li>Enterprise resource planning (ERP) solutions</li>
+      <li>Disaster recovery and backup solutions</li>
+    </ul>
+  </p>
+
+  <h5>6. Security & Compliance</h5>
+  <p>
+    Cloud platforms offer built-in security features, but users should ensure:
+    <ul>
+      <li>Strong identity and access management (IAM)</li>
+      <li>Encryption of data at rest and in transit</li>
+      <li>Regular auditing and compliance with standards (ISO, GDPR, HIPAA)</li>
+      <li>Continuous monitoring and threat detection</li>
+    </ul>
+  </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Core Skills -->
+      <div id="core-skills" class="tab-content">
+        <h3>Core Skills</h3>
+        <ul>
+          <li>Understanding Cloud Models (IaaS, PaaS, SaaS)</li>
+          <li>Cloud Platform Proficiency (AWS, Azure, GCP)</li>
+          <li>Cloud Storage & Networking Concepts</li>
+          <li>Compute Services & Virtualization</li>
+          <li>Cloud Security & Identity Management</li>
+          <li>Monitoring & Cost Optimization</li>
+          <li>Serverless & Container Services (Lambda, Functions, Kubernetes)</li>
+          <li>Infrastructure as Code (Terraform, CloudFormation)</li>
+          <li>Experience with CLI & Web Console Management</li>
+        </ul>
+      </div>
+
+      <!-- Career -->
+      <div id="career" class="tab-content">
+        <h3>Career Opportunities</h3>
+        <ul>
+          <li>Cloud Engineer</li>
+          <li>Cloud Solutions Architect</li>
+          <li>DevOps Engineer (Cloud Focus)</li>
+          <li>Cloud Security Specialist</li>
+          <li>Backend/Full-Stack Developer with Cloud expertise</li>
+          <li>Site Reliability Engineer (Cloud)</li>
+        </ul>
+
+        <h3>Internship Opportunities</h3>
+        <ul>
+          <li>Cloud Computing Internship</li>
+          <li>Cloud Infrastructure & DevOps Internship</li>
+          <li>Serverless/Containerization Internship</li>
+          <li>Internship at IT companies and startups</li>
+          <li>Internship at GSR Technologicals</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+</div>
