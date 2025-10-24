@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Login</h2>
+
+    <input type="email" id="loginEmail" placeholder="Enter Email" />
+    <input type="password" id="loginPassword" placeholder="Enter Password" />
+    
+    <div class="otp-section">
+      <button onclick="generateOTP()">Generate OTP</button>
+      <p>OTP: <span id="otpCode"></span></p>
+      <input type="text" id="enteredOTP" placeholder="Enter above OTP" />
+    </div>
+
+    <button onclick="login()">Login</button>
+    <p id="loginMessage"></p>
+
+    <a href="update-password.html">Forgot password</a>
+    <p>Don't have an account? <a href="signup.html">Sign up here</a></p>
+
+    <script>
+      function forgotPassword() {
+        window.location.href = "update-password.html";
+      }
+    </script>
+
+    <script src="script.js"></script>
+  </div>
+</body>
+</html>

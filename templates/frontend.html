@@ -1,0 +1,608 @@
+<div class="content-body">
+  <section class="content-section frontend-development-section two-column-layout">
+    <!-- Left: Tabs -->
+    <div class="tabs-list">
+      <button class="tab-btn active" onclick="showTabContent('overview')">Overview</button>
+      <button class="tab-btn" onclick="showTabContent('technologies')">Key Technologies</button>
+      <button class="tab-btn" onclick="showTabContent('core-skills')">Core Skills</button>
+      <button class="tab-btn" onclick="showTabContent('career')">Career Opportunities</button>
+    </div>
+
+    <!-- Right: Tab Content -->
+    <div class="tab-contents">
+      <div id="overview" class="tab-content active">
+  <h3>Frontend Development Overview</h3>
+  <p>
+    Frontend development is the process of building the part of a website or application that users can see and interact with. It focuses on the user interface (UI) and user experience (UX) to make websites clear, attractive, and easy to use.
+  </p>
+  <p>Frontend developers use:</p>
+  <ul>
+    <li><b>HTML</b> to create the structure of web pages</li>
+    <li><b>CSS</b> to style pages with colors, fonts, and layouts</li>
+    <li><b>JavaScript</b> to make pages interactive and dynamic</li>
+  </ul>
+  <p>
+    The goal is to create websites that look good, work smoothly, and adapt to different devices like desktops, tablets, and phones. A well-built frontend improves user satisfaction and ensures a positive experience when interacting with a website or app.
+  </p>
+    </div>
+      <div id="technologies" class="tab-content">
+  <h3 class="tab-heading">Key Technologies</h3>
+
+  <!-- Sub-tabs -->
+  <div class="sub-tabs">
+    <button class="sub-tab-btn active" onclick="showSubTab('html')">HTML</button>
+    <button class="sub-tab-btn" onclick="showSubTab('css')">CSS</button>
+    <button class="sub-tab-btn" onclick="showSubTab('javascript')">JavaScript</button>
+  </div>
+
+  <!-- Sub-tab contents -->
+  <div class="sub-tab-content-area">
+    <div id="html" class="sub-tab-content active">
+  <h4>HTML</h4>
+
+  <!-- 1. Introduction to HTML -->
+  <h5>1. Introduction to HTML</h5>
+  <p>HTML stands for <b>HyperText Markup Language</b>.</p>
+  <p>It is the standard language for creating webpages.</p>
+  <p>HTML provides the structure for web content like headings, paragraphs, links, images, tables, and forms.</p>
+  <p>Browsers read HTML files and render them visually.</p>
+
+  <!-- 2. Basic Structure -->
+  <h5>2. Basic Structure of an HTML Document</h5>
+  <p>Every HTML document has a basic structure:</p>
+  <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Main Heading&lt;/h1&gt;
+    &lt;p&gt;Some paragraph text.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+  </pre>
+  <ul>
+    <li>&lt;!DOCTYPE html&gt; – Declares the document as HTML5</li>
+    <li>&lt;html&gt; – Root element of the HTML page</li>
+    <li>&lt;head&gt; – Contains metadata, title, links to CSS/JS</li>
+    <li>&lt;title&gt; – Page title shown in the browser tab</li>
+    <li>&lt;body&gt; – Visible content on the webpage</li>
+  </ul>
+
+  <!-- 3. HTML Elements & Tags -->
+  <h5>3. HTML Elements & Tags</h5>
+  <p>HTML content is made of elements, which consist of tags.</p>
+  <pre>&lt;p&gt;This is a paragraph.&lt;/p&gt;</pre>
+  <ul>
+    <li>&lt;p&gt; – Opening tag</li>
+    <li>&lt;/p&gt; – Closing tag</li>
+    <li>This is a paragraph. – Content</li>
+  </ul>
+  <p>Some common tags:</p>
+  <ul>
+    <li>Headings: &lt;h1&gt; to &lt;h6&gt;</li>
+    <li>Paragraph: &lt;p&gt;</li>
+    <li>Links: &lt;a&gt;</li>
+    <li>Images: &lt;img&gt;</li>
+    <li>Lists: &lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;</li>
+    <li>Divisions: &lt;div&gt;</li>
+    <li>Spans: &lt;span&gt;</li>
+  </ul>
+
+  <!-- 4. Headings -->
+  <h5>4. Headings</h5>
+  <pre>
+&lt;h1&gt;Main Heading&lt;/h1&gt;
+&lt;h2&gt;Sub-heading&lt;/h2&gt;
+&lt;h3&gt;Section Title&lt;/h3&gt;
+  </pre>
+  <p>&lt;h1&gt; is the largest heading, &lt;h6&gt; is the smallest.</p>
+  <p>Headings are important for SEO and content structure.</p>
+
+  <!-- 5. Paragraphs -->
+  <h5>5. Paragraphs</h5>
+  <pre>&lt;p&gt;This is a paragraph of text.&lt;/p&gt;</pre>
+  <p>Browsers automatically add space above and below paragraphs.</p>
+
+  <!-- 6. Links -->
+  <h5>6. Links (Hyperlinks)</h5>
+  <pre>&lt;a href="https://www.example.com"&gt;Visit Example&lt;/a&gt;</pre>
+  <ul>
+    <li>href attribute specifies the URL</li>
+    <li>Can link to other pages or sections using anchors</li>
+  </ul>
+
+  <!-- 7. Images -->
+  <h5>7. Images</h5>
+  <pre>&lt;img src="image.jpg" alt="Description of image" width="300"&gt;</pre>
+  <ul>
+    <li>src – Image file location</li>
+    <li>alt – Text displayed if image fails to load</li>
+    <li>width & height – Size of image</li>
+  </ul>
+
+  <!-- 8. Lists -->
+  <h5>8. Lists</h5>
+  <p>HTML has ordered and unordered lists.</p>
+  <pre>
+&lt;ul&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+  &lt;li&gt;CSS&lt;/li&gt;
+  &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;Learn HTML&lt;/li&gt;
+  &lt;li&gt;Learn CSS&lt;/li&gt;
+  &lt;li&gt;Learn JavaScript&lt;/li&gt;
+&lt;/ol&gt;
+  </pre>
+
+  <!-- 9. Tables -->
+  <h5>9. Tables</h5>
+  <pre>
+&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;John&lt;/td&gt;
+    &lt;td&gt;25&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+  </pre>
+  <ul>
+    <li>&lt;table&gt; – Table container</li>
+    <li>&lt;tr&gt; – Table row</li>
+    <li>&lt;th&gt; – Table header</li>
+    <li>&lt;td&gt; – Table data</li>
+  </ul>
+
+  <!-- 10. Forms -->
+  <h5>10. Forms</h5>
+  <pre>
+&lt;form action="/submit" method="post"&gt;
+  &lt;label for="name"&gt;Name:&lt;/label&gt;
+  &lt;input type="text" id="name" name="name"&gt;
+  &lt;input type="submit" value="Submit"&gt;
+&lt;/form&gt;
+  </pre>
+  <ul>
+    <li>&lt;form&gt; – Form container</li>
+    <li>action – URL to send data</li>
+    <li>method – GET or POST</li>
+    <li>&lt;input&gt; – User input field</li>
+    <li>&lt;label&gt; – Describes input</li>
+  </ul>
+  <p>Other input types: password, email, number, checkbox, radio, submit.</p>
+
+  <!-- 11. Divisions and Spans -->
+  <h5>11. Divisions and Spans</h5>
+  <pre>
+&lt;div class="container"&gt;
+  &lt;p&gt;This is a paragraph inside a div.&lt;/p&gt;
+  &lt;span class="highlight"&gt;Highlighted text&lt;/span&gt;
+&lt;/div&gt;
+  </pre>
+  <p>&lt;div&gt; – Block container used to group elements</p>
+  <p>&lt;span&gt; – Inline container for styling a part of text</p>
+
+  <!-- 12. Semantic HTML -->
+  <h5>12. Semantic HTML</h5>
+  <ul>
+    <li>&lt;header&gt; – Page header</li>
+    <li>&lt;footer&gt; – Page footer</li>
+    <li>&lt;nav&gt; – Navigation links</li>
+    <li>&lt;section&gt; – Section of a page</li>
+    <li>&lt;article&gt; – Independent content</li>
+    <li>&lt;aside&gt; – Side content (like a sidebar)</li>
+  </ul>
+
+  <!-- 13. Comments -->
+  <h5>13. Comments</h5>
+  <pre>&lt;!-- This is a comment --&gt;</pre>
+
+  <!-- 14. Attributes -->
+  <h5>14. Attributes</h5>
+  <ul>
+    <li>id – Unique identifier</li>
+    <li>class – Group elements for styling</li>
+    <li>src – Source of an image</li>
+    <li>href – URL for links</li>
+    <li>alt – Alternative text</li>
+  </ul>
+
+  <!-- 15. HTML Best Practices -->
+  <h5>15. HTML Best Practices</h5>
+  <ul>
+    <li>Always use lowercase tags.</li>
+    <li>Close all tags properly.</li>
+    <li>Use semantic HTML for readability and SEO.</li>
+    <li>Indent nested elements for clarity.</li>
+    <li>Add alt text to images.</li>
+  </ul>
+</div>
+
+
+    <div id="css" class="sub-tab-content">
+  <h4>CSS (Cascading Style Sheets)</h4>
+
+  <h5>1. CSS Overview</h5>
+  <p>CSS is a style sheet language used to describe the look and formatting of a document written in HTML or XML. While HTML defines the structure, CSS defines the visual presentation of web pages.</p>
+  <ul>
+    <li>Makes web pages visually appealing with colors, fonts, layouts, spacing, and animations.</li>
+    <li>Enables responsive design, allowing web pages to adapt to different screen sizes.</li>
+    <li>Works with HTML elements, selecting them via <strong>selectors</strong> to apply <strong>style rules</strong>.</li>
+    <li>Allows adding effects like hover changes, transitions, and animations for interactivity.</li>
+  </ul>
+
+  <h5>2. Key Benefits of CSS</h5>
+  <ul>
+    <li>Separation of Content and Style – HTML focuses on structure; CSS handles design.</li>
+    <li>Consistency Across Pages – Apply the same styles across multiple pages using external CSS.</li>
+    <li>Reduced Code Duplication – A single CSS rule can style multiple elements efficiently.</li>
+    <li>Responsive Design – Adjust layouts for desktops, tablets, and mobile devices using media queries.</li>
+    <li>Interactive & Dynamic Websites – CSS animations and hover effects enhance user experience.</li>
+  </ul>
+
+  <h5>3. Types of CSS</h5>
+  <ul>
+    <li><strong>Inline CSS:</strong> Added directly to HTML elements using the <code>style</code> attribute.
+      <pre>&lt;p style="color: red; font-size:16px;"&gt;Hello World&lt;/p&gt;</pre>
+    </li>
+    <li><strong>Internal CSS:</strong> Written inside &lt;style&gt; tags in the HTML &lt;head&gt;.
+      <pre>
+&lt;style&gt;
+  p { color: blue; font-size: 16px; font-family: Arial; }
+&lt;/style&gt;
+      </pre>
+    </li>
+    <li><strong>External CSS:</strong> Stored in a separate <code>.css</code> file and linked to HTML.
+      <pre>&lt;link rel="stylesheet" href="style.css"&gt;</pre>
+    </li>
+  </ul>
+
+  <h5>4. Core Features of CSS</h5>
+
+  <h6>Selectors</h6>
+  <p>Selectors are used to target specific HTML elements for styling.</p>
+  <pre>
+/* Element selector */
+p { color: green; }
+
+/* Class selector */
+.text { font-size: 18px; }
+
+/* ID selector */
+#main-title { text-align: center; }
+
+/* Pseudo-class */
+a:hover { color: orange; }
+
+/* Pseudo-element */
+p::first-line { font-weight: bold; }
+  </pre>
+
+  <h6>Box Model</h6>
+  <p>Every HTML element can be considered as a rectangular box. The box model includes:</p>
+  <ul>
+    <li><strong>Content:</strong> The text or image inside the element.</li>
+    <li><strong>Padding:</strong> Space between content and border.</li>
+    <li><strong>Border:</strong> The edge surrounding padding.</li>
+    <li><strong>Margin:</strong> Space outside the border, separating elements.</li>
+  </ul>
+  <pre>
+div {
+  width: 200px;
+  padding: 10px;
+  border: 2px solid black;
+  margin: 20px;
+}
+  </pre>
+
+  <h6>Flexbox Example</h6>
+  <p>Flexbox allows you to create responsive layouts easily by controlling alignment and spacing of items.</p>
+  <pre>
+.container {
+  display: flex;
+  justify-content: space-between; /* distributes space evenly */
+  align-items: center;            /* aligns items vertically */
+}
+  </pre>
+
+  <h6>Grid Example</h6>
+  <p>CSS Grid enables two-dimensional layouts for more complex designs.</p>
+  <pre>
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-gap: 10px;
+}
+  </pre>
+
+  <h6>Media Queries</h6>
+  <p>Media queries make websites responsive by applying different styles for different screen sizes.</p>
+  <pre>
+@media screen and (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+  .container {
+    flex-direction: column;
+  }
+}
+  </pre>
+
+  <h6>Transitions & Animations</h6>
+  <p>CSS transitions and animations add smooth effects when properties change.</p>
+  <pre>
+button {
+  background-color: blue;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: green;
+}
+  </pre>
+
+  <h6>Colors in CSS</h6>
+  <p>CSS supports multiple ways to define colors:</p>
+  <ul>
+    <li>Named colors: red, blue, green</li>
+    <li>Hexadecimal: #ff0000</li>
+    <li>RGB: rgb(255, 0, 0)</li>
+    <li>HSL: hsl(0, 100%, 50%)</li>
+    <li>RGBA (with opacity): rgba(255, 0, 0, 0.5)</li>
+  </ul>
+
+  <h6>Fonts & Text Styling</h6>
+  <pre>
+p {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+  </pre>
+
+  <h6>Advanced Effects</h6>
+  <ul>
+    <li>Shadows: box-shadow, text-shadow</li>
+    <li>Gradients: linear-gradient, radial-gradient</li>
+    <li>Transformations: rotate(), scale(), translate()</li>
+  </ul>
+
+  <h5>5. CSS Specificity & Cascade</h5>
+  <p>The "Cascading" in CSS refers to how styles are applied based on priority:</p>
+  <ul>
+    <li>Inline styles → highest priority</li>
+    <li>ID selectors → higher priority than class or element selectors</li>
+    <li>Class, attribute, pseudo-class selectors → medium priority</li>
+    <li>Element and pseudo-element selectors → lowest priority</li>
+  </ul>
+  <p>If multiple rules target the same element, the <strong>more specific rule wins</strong>.</p>
+
+  <h5>6. Summary</h5>
+  <ul>
+    <li>CSS controls how HTML elements appear visually.</li>
+    <li>It provides layout, colors, fonts, spacing, responsiveness, and animations.</li>
+    <li>Core features include selectors, properties, box model, positioning, flexbox/grid, media queries, transitions, and animations.</li>
+    <li>Using CSS effectively allows developers to build modern, responsive, and visually appealing websites.</li>
+  </ul>
+</div>
+
+
+
+    <div id="javascript" class="sub-tab-content">
+  <h4>JavaScript</h4>
+
+  <h5>1. JavaScript Overview</h5>
+  <p>JavaScript is a high-level, interpreted programming language used to make web pages interactive and dynamic. It works alongside HTML and CSS to create modern, responsive websites.</p>
+  <ul>
+    <li>Runs in the browser (client-side) and can also run on the server using Node.js.</li>
+    <li>Enables interactivity such as form validation, sliders, pop-ups, and dynamic content updates.</li>
+    <li>Event-driven programming allows response to user actions like clicks, key presses, or page loading.</li>
+    <li>Supports object-oriented, functional, and procedural programming paradigms.</li>
+  </ul>
+
+  <h5>2. Key Features of JavaScript</h5>
+  <ul>
+    <li>Manipulates HTML and CSS dynamically through the DOM (Document Object Model).</li>
+    <li>Handles events and user interactions effectively.</li>
+    <li>Supports asynchronous programming for AJAX, fetch API, and promises.</li>
+    <li>Can create single-page applications (SPAs) using frameworks like React, Angular, or Vue.</li>
+    <li>Supports modern ES6+ features like arrow functions, template literals, destructuring, and modules.</li>
+  </ul>
+
+  <h5>3. How JavaScript Works</h5>
+  <ul>
+    <li>Inline: Directly inside HTML elements using attributes like <code>onclick</code>.</li>
+    <li>Internal: Inside &lt;script&gt; tags in the HTML document.</li>
+    <li>External: In a separate <code>.js</code> file, linked using &lt;script src="file.js"&gt;&lt;/script&gt;.</li>
+  </ul>
+
+  <h5>4. Basic JavaScript Example</h5>
+  <p>Example: Changing text when a button is clicked.</p>
+  <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;JavaScript Example&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1 id="greeting"&gt;Hello!&lt;/h1&gt;
+  &lt;button onclick="changeText()"&gt;Click Me&lt;/button&gt;
+
+  &lt;script&gt;
+    function changeText() {
+      document.getElementById("greeting").innerText = "Hello, JavaScript!";
+    }
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+  </pre>
+
+  <h5>5. JavaScript Core Concepts</h5>
+
+  <h6>Variables</h6>
+  <pre>
+let name = "Alice";  // ES6 variable
+const pi = 3.14159;  // Constant value
+var age = 20;        // Older variable declaration
+  </pre>
+
+  <h6>Data Types</h6>
+  <ul>
+    <li>Numbers: <code>let num = 10;</code></li>
+    <li>Strings: <code>let str = "Hello";</code></li>
+    <li>Booleans: <code>let flag = true;</code></li>
+    <li>Arrays: <code>let arr = [1,2,3];</code></li>
+    <li>Objects: <code>let obj = {name: "Alice", age: 20};</code></li>
+    <li>Null and Undefined types for empty or uninitialized variables.</li>
+  </ul>
+
+  <h6>Functions</h6>
+  <pre>
+function greet(name) {
+  alert("Hello, " + name + "!");
+}
+greet("Alice");
+
+// ES6 arrow function
+const greetArrow = name =&gt; console.log("Hi, " + name);
+greetArrow("Bob");
+  </pre>
+
+  <h6>Loops and Conditionals</h6>
+  <pre>
+for (let i = 1; i &lt;= 5; i++) {
+  console.log("Count: " + i);
+}
+
+let score = 85;
+if (score &gt;= 90) {
+  console.log("A grade");
+} else if (score &gt;= 75) {
+  console.log("B grade");
+} else {
+  console.log("C grade");
+}
+  </pre>
+
+  <h6>Events</h6>
+  <pre>
+&lt;button id="myBtn"&gt;Click&lt;/button&gt;
+
+&lt;script&gt;
+document.getElementById("myBtn").addEventListener("click", function() {
+  alert("Button clicked!");
+});
+&lt;/script&gt;
+  </pre>
+
+  <h6>DOM Manipulation</h6>
+  <pre>
+&lt;div id="demo"&gt;Original Text&lt;/div&gt;
+&lt;button onclick="changeDemo()"&gt;Change Text&lt;/button&gt;
+
+&lt;script&gt;
+function changeDemo() {
+  document.getElementById("demo").innerHTML = "Text changed!";
+}
+&lt;/script&gt;
+  </pre>
+
+  <h5>6. Advanced Topics</h5>
+
+  <h6>1. Arrays and Loops</h6>
+  <pre>
+let fruits = ["Apple", "Banana", "Cherry"];
+fruits.forEach(fruit =&gt; console.log(fruit));
+  </pre>
+
+  <h6>2. Objects and JSON</h6>
+  <pre>
+let person = {name: "Alice", age: 25};
+console.log(person.name);  // Alice
+
+let jsonString = JSON.stringify(person); // Convert object to JSON
+let jsonObj = JSON.parse(jsonString);    // Convert JSON back to object
+  </pre>
+
+  <h6>3. ES6 Features</h6>
+  <ul>
+    <li>Arrow functions: <code>() =&gt; {}</code></li>
+    <li>Template literals: <code>`Hello ${name}`</code></li>
+    <li>Destructuring: <code>const {name, age} = person;</code></li>
+    <li>Modules: Import/export code between files.</li>
+  </ul>
+
+  <h6>4. Asynchronous JavaScript</h6>
+  <p>JavaScript can perform asynchronous operations using <strong>callbacks</strong>, <strong>promises</strong>, and <strong>async/await</strong>.</p>
+  <pre>
+// Promise example
+fetch("https://api.example.com/data")
+  .then(response =&gt; response.json())
+  .then(data =&gt; console.log(data))
+  .catch(error =&gt; console.log(error));
+  </pre>
+
+  <h5>7. Summary</h5>
+  <ul>
+    <li>JavaScript is essential for creating dynamic, interactive web pages.</li>
+    <li>It works with HTML and CSS to control content, style, and behavior.</li>
+    <li>Core concepts include variables, functions, events, loops, conditionals, DOM manipulation, and asynchronous programming.</li>
+    <li>Advanced features like ES6 syntax, promises, and JSON make coding more efficient and modern.</li>
+    <li>Mastering JavaScript is key to becoming a successful front-end or full-stack developer.</li>
+  </ul>
+</div>
+  </div>
+</div>
+
+
+        <!-- Core Skills Section -->
+<div id="core-skills" class="tab-content">
+  <h3>Core Skills</h3>
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+    <li>Responsive & Mobile-First Design</li>
+    <li>Version Control (Git)</li>
+    <li>Frontend Frameworks / Libraries (React, Angular, Vue)</li>
+    <li>CSS Preprocessors (SASS, LESS)</li>
+    <li>Build Tools / Task Runners (Webpack, Gulp)</li>
+    <li>Browser Developer Tools</li>
+    <li>Problem-Solving & Logical Thinking</li>
+    <li>Creativity & Attention to Detail</li>
+    <li>Collaboration & Communication Skills</li>
+  </ul>
+</div>
+
+<!-- Career & Internship Section -->
+  <div id="career" class="tab-content">
+  <h3>Career Opportunities</h3>
+  <ul>
+    <li>Frontend Developer</li>
+    <li>UI Engineer</li>
+    <li>Web Designer</li>
+    <li>React / Angular Developer</li>
+  </ul>
+
+  <h3>Internship Opportunities</h3>
+  <ul>
+    <li>Internship at GSR Technologicals</li>
+    <li>Frontend development Internship
+  </ul>
+  </div>
+
+
+    </div>
+  </section>
+</div>

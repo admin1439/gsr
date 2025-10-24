@@ -1,0 +1,393 @@
+<div class="content-body">
+  <section class="content-section cybersecurity-section two-column-layout">
+    <!-- Left: Tabs -->
+    <div class="tabs-list">
+      <button class="tab-btn active" onclick="showTabContent('overview')">Overview</button>
+      <button class="tab-btn" onclick="showTabContent('technologies')">Key Technologies</button>
+      <button class="tab-btn" onclick="showTabContent('core-skills')">Core Skills</button>
+      <button class="tab-btn" onclick="showTabContent('career')">Career Opportunities</button>
+    </div>
+
+    <!-- Right: Tab Content -->
+    <div class="tab-contents">
+
+      <!-- Overview -->
+      <div id="overview" class="tab-content active">
+        <h3>Cybersecurity Overview</h3>
+        <p>
+          Cybersecurity involves protecting computer systems, networks, and data from unauthorized access, attacks, damage, or theft. It ensures confidentiality, integrity, and availability of information in digital systems.
+        </p>
+        <p>
+          Core objectives include:
+        </p>
+        <ul>
+          <li>Protecting sensitive data and intellectual property</li>
+          <li>Preventing cyber attacks and breaches</li>
+          <li>Maintaining system availability and reliability</li>
+          <li>Ensuring compliance with legal and regulatory standards</li>
+        </ul>
+      </div>
+
+      <!-- Key Technologies -->
+      <div id="technologies" class="tab-content">
+        <h3 class="tab-heading">Key Technologies</h3>
+
+        <!-- Sub-tabs -->
+        <div class="sub-tabs">
+          <button class="sub-tab-btn active" onclick="showSubTab('network-security')">Network Security</button>
+          <button class="sub-tab-btn" onclick="showSubTab('application-security')">Application Security</button>
+          <button class="sub-tab-btn" onclick="showSubTab('cryptography')">Cryptography</button>
+          <button class="sub-tab-btn" onclick="showSubTab('security-tools')">Security Tools</button>
+        </div>
+
+        <!-- Sub-tab contents -->
+        <div class="sub-tab-content-area">
+
+          <!-- Network Security -->
+          <div id="network-security" class="sub-tab-content active">
+            <h4>Network Security</h4>
+  <p>
+    Network Security is the practice of protecting computer networks from unauthorized access, misuse, attacks, or data breaches. 
+    It ensures the confidentiality, integrity, and availability of network resources and data.
+  </p>
+
+  <h5>1. Overview</h5>
+  <p>
+    Network security involves policies, practices, and technologies to prevent cyber threats, control traffic, and monitor network activity. 
+    It covers both hardware and software measures for safeguarding networks.
+  </p>
+
+  <h5>2. Key Components</h5>
+  <p>
+    <ul>
+      <li><b>Firewalls:</b> Control incoming and outgoing network traffic based on security rules.</li>
+      <li><b>Intrusion Detection/Prevention Systems (IDS/IPS):</b> Detect and block suspicious activities.</li>
+      <li><b>Virtual Private Networks (VPN):</b> Secure remote access to networks via encrypted tunnels.</li>
+      <li><b>Antivirus & Anti-malware:</b> Protect against malicious software spreading through networks.</li>
+      <li><b>Access Control:</b> Restrict user and device access to sensitive network areas.</li>
+      <li><b>Encryption:</b> Secure data in transit using protocols like SSL/TLS, IPsec.</li>
+    </ul>
+  </p>
+
+  <h5>3. Types of Network Security</h5>
+  <p>
+    <ul>
+      <li><b>Perimeter Security:</b> Protects the network boundary using firewalls, routers, and gateways.</li>
+      <li><b>Internal Network Security:</b> Monitors internal traffic, segments networks, and prevents lateral attacks.</li>
+      <li><b>Wireless Network Security:</b> Secures Wi-Fi connections using WPA3, strong passwords, and access points management.</li>
+      <li><b>Endpoint Security:</b> Protects devices connected to the network (laptops, smartphones, IoT devices).</li>
+      <li><b>Cloud Network Security:</b> Secures cloud resources, virtual networks, and APIs.</li>
+    </ul>
+  </p>
+
+  <h5>4. Network Security Protocols</h5>
+  <p>
+    <ul>
+      <li>SSL/TLS – Secure web communication</li>
+      <li>IPsec – Encrypts IP packets</li>
+      <li>SSH – Secure remote login</li>
+      <li>HTTPS – Secure HTTP traffic</li>
+      <li>SNMPv3 – Secure network monitoring</li>
+    </ul>
+  </p>
+
+  <h5>5. Security Measures & Best Practices</h5>
+  <p>
+    <ul>
+      <li>Regular network monitoring and auditing</li>
+      <li>Strong passwords and multi-factor authentication (MFA)</li>
+      <li>Segmenting networks into VLANs</li>
+      <li>Patch management and software updates</li>
+      <li>Employee training and security awareness</li>
+    </ul>
+  </p>
+
+  <h5>6. Tools & Technologies</h5>
+  <p>
+    <ul>
+      <li>Wireshark – Network traffic analysis</li>
+      <li>Nmap – Network scanning and vulnerability discovery</li>
+      <li>Snort – Intrusion detection/prevention</li>
+      <li>pfSense – Firewall and router solution</li>
+      <li>OpenVAS – Vulnerability scanning</li>
+    </ul>
+  </p>
+
+  <h5>7. Use Cases</h5>
+  <p>
+    <ul>
+      <li>Prevent unauthorized access to corporate networks</li>
+      <li>Secure communication between remote offices</li>
+      <li>Detect and respond to cyber threats in real-time</li>
+      <li>Protect sensitive customer and enterprise data</li>
+      <li>Compliance with standards like ISO 27001, GDPR, and NIST</li>
+    </ul>
+  </p>
+          </div>
+
+          <!-- Application Security -->
+          <div id="application-security" class="sub-tab-content">
+            <h4>Application Security</h4>
+  <p>
+    Application Security focuses on protecting software applications from threats throughout their lifecycle. 
+    It involves implementing security measures at the design, development, deployment, and maintenance stages to prevent vulnerabilities and attacks.
+  </p>
+
+  <h5>1. Overview</h5>
+  <p>
+    Application security ensures that software is protected against threats like data breaches, malware, and unauthorized access. 
+    It combines secure coding practices, testing, and runtime protection.
+  </p>
+
+  <h5>2. Key Components</h5>
+  <p>
+    <ul>
+      <li><b>Secure Coding:</b> Writing code that follows security best practices to prevent vulnerabilities like SQL injection, XSS, CSRF.</li>
+      <li><b>Authentication & Authorization:</b> Ensuring users are who they claim to be and have proper access permissions.</li>
+      <li><b>Input Validation:</b> Validating and sanitizing user input to prevent attacks.</li>
+      <li><b>Encryption:</b> Protecting sensitive data in transit and at rest.</li>
+      <li><b>Security Testing:</b> Regular testing using methods like penetration testing and static/dynamic analysis.</li>
+    </ul>
+  </p>
+
+  <h5>3. Common Vulnerabilities</h5>
+  <p>
+    <ul>
+      <li>SQL Injection – Malicious SQL commands executed through user input</li>
+      <li>Cross-Site Scripting (XSS) – Injecting scripts into web pages viewed by others</li>
+      <li>Cross-Site Request Forgery (CSRF) – Unauthorized commands sent from authenticated users</li>
+      <li>Insecure Deserialization – Executing untrusted data as code</li>
+      <li>Broken Authentication & Session Management – Weak password storage or session hijacking</li>
+    </ul>
+  </p>
+
+  <h5>4. Security Measures & Best Practices</h5>
+  <p>
+    <ul>
+      <li>Use HTTPS and secure protocols</li>
+      <li>Implement strong authentication (MFA) and role-based access control</li>
+      <li>Sanitize and validate all user inputs</li>
+      <li>Regular code reviews and security testing</li>
+      <li>Patch and update applications frequently</li>
+      <li>Use Web Application Firewalls (WAF)</li>
+    </ul>
+  </p>
+
+  <h5>5. Tools & Technologies</h5>
+  <p>
+    <ul>
+      <li>OWASP ZAP – Web application security scanner</li>
+      <li>Burp Suite – Security testing for web applications</li>
+      <li>Veracode – Application vulnerability scanning</li>
+      <li>SonarQube – Static code analysis for security</li>
+      <li>Fortify – Application security testing suite</li>
+    </ul>
+  </p>
+
+  <h5>6. Use Cases</h5>
+  <p>
+    <ul>
+      <li>Protect web, mobile, and desktop applications from attacks</li>
+      <li>Ensure secure transactions in e-commerce platforms</li>
+      <li>Prevent data leaks and unauthorized access to sensitive information</li>
+      <li>Maintain compliance with industry standards like OWASP Top 10, PCI-DSS</li>
+    </ul>
+  </p>
+          </div>
+
+          <!-- Cryptography -->
+          <div id="cryptography" class="sub-tab-content">
+            <h4>Cryptography</h4>
+  <p>
+    Cryptography is the practice of securing information by transforming it into unreadable formats for unauthorized users. 
+    It ensures confidentiality, integrity, authentication, and non-repudiation of data in transit and at rest.
+  </p>
+
+  <h5>1. Overview</h5>
+  <p>
+    Cryptography protects sensitive data from interception, tampering, and unauthorized access using mathematical algorithms and keys. 
+    It is widely used in secure communications, digital signatures, and data protection.
+  </p>
+
+  <h5>2. Key Concepts</h5>
+  <p>
+    <ul>
+      <li><b>Encryption:</b> Converting plaintext into ciphertext using an algorithm and key.</li>
+      <li><b>Decryption:</b> Converting ciphertext back to plaintext using a key.</li>
+      <li><b>Symmetric Key Cryptography:</b> Same key is used for encryption and decryption (e.g., AES, DES).</li>
+      <li><b>Asymmetric Key Cryptography:</b> Uses a public key for encryption and private key for decryption (e.g., RSA, ECC).</li>
+      <li><b>Hash Functions:</b> Generate fixed-length hash values for integrity verification (e.g., SHA-256, MD5).</li>
+      <li><b>Digital Signatures:</b> Authenticate the sender and ensure non-repudiation.</li>
+    </ul>
+  </p>
+
+  <h5>3. Common Algorithms</h5>
+  <p>
+    <ul>
+      <li>AES (Advanced Encryption Standard) – Symmetric encryption for secure data storage</li>
+      <li>DES/3DES – Legacy symmetric encryption algorithms</li>
+      <li>RSA – Public-key encryption for secure communication</li>
+      <li>ECC (Elliptic Curve Cryptography) – Efficient asymmetric encryption</li>
+      <li>SHA family (SHA-1, SHA-256) – Hash functions for data integrity</li>
+      <li>HMAC – Keyed-hash for message authentication</li>
+    </ul>
+  </p>
+
+  <h5>4. Security Measures & Best Practices</h5>
+  <p>
+    <ul>
+      <li>Use strong, sufficiently long keys (AES-256, RSA 2048+)</li>
+      <li>Keep private keys secure and never hard-code them</li>
+      <li>Implement encryption for sensitive data at rest and in transit</li>
+      <li>Regularly update cryptographic libraries to avoid vulnerabilities</li>
+      <li>Use secure protocols like TLS/SSL for communication</li>
+    </ul>
+  </p>
+
+  <h5>5. Tools & Technologies</h5>
+  <p>
+    <ul>
+      <li>OpenSSL – Toolkit for SSL/TLS and general cryptography</li>
+      <li>GnuPG (GPG) – Encrypting and signing data and communications</li>
+      <li>Hashcat – Password recovery and hash cracking tool</li>
+      <li>VeraCrypt – Disk encryption software</li>
+      <li>Key Management Systems (AWS KMS, Azure Key Vault)</li>
+    </ul>
+  </p>
+
+  <h5>6. Use Cases</h5>
+  <p>
+    <ul>
+      <li>Securing communication channels (HTTPS, VPN)</li>
+      <li>Protecting sensitive files and databases</li>
+      <li>Digital signatures for documents and emails</li>
+      <li>Authentication and secure login mechanisms</li>
+      <li>Blockchain and cryptocurrency security</li>
+    </ul>
+  </p>
+          </div>
+
+          <!-- Security Tools -->
+          <div id="security-tools" class="sub-tab-content">
+            <h4>Security Tools</h4>
+  <p>
+    Security tools help professionals identify, prevent, and respond to cyber threats. 
+    They are essential for monitoring, testing, and securing networks, systems, and applications.
+  </p>
+
+  <h5>1. Network Security Tools</h5>
+  <p>
+    Tools used to monitor and protect networks from unauthorized access and attacks.
+    <ul>
+      <li><b>Nmap:</b> Network scanning and discovery tool for identifying hosts, services, and open ports.</li>
+      <li><b>Wireshark:</b> Packet analyzer to inspect network traffic in real time.</li>
+      <li><b>Snort:</b> Intrusion detection and prevention system (IDS/IPS).</li>
+      <li><b>Metasploit:</b> Framework for penetration testing and vulnerability assessment.</li>
+    </ul>
+  </p>
+
+  <h5>2. Vulnerability Assessment Tools</h5>
+  <p>
+    Tools to detect security weaknesses in systems and applications.
+    <ul>
+      <li><b>Nessus:</b> Comprehensive vulnerability scanning tool.</li>
+      <li><b>OpenVAS:</b> Open-source vulnerability assessment system.</li>
+      <li><b>Burp Suite:</b> Web application security testing tool.</li>
+    </ul>
+  </p>
+
+  <h5>3. Malware & Threat Analysis Tools</h5>
+  <p>
+    Tools to detect, analyze, and remove malicious software.
+    <ul>
+      <li><b>VirusTotal:</b> Online service to analyze files and URLs for malware.</li>
+      <li><b>Cuckoo Sandbox:</b> Automated malware analysis environment.</li>
+      <li><b>YARA:</b> Tool for pattern matching to identify malware.</li>
+    </ul>
+  </p>
+
+  <h5>4. Cryptography & Encryption Tools</h5>
+  <p>
+    Tools to secure data using encryption and cryptographic techniques.
+    <ul>
+      <li><b>OpenSSL:</b> Toolkit for SSL/TLS and general cryptography.</li>
+      <li><b>GnuPG (GPG):</b> Encrypting and signing data and communications.</li>
+      <li><b>VeraCrypt:</b> Disk and file encryption software.</li>
+    </ul>
+  </p>
+
+  <h5>5. Security Information & Event Management (SIEM)</h5>
+  <p>
+    Tools to collect, analyze, and respond to security events across an organization.
+    <ul>
+      <li><b>Splunk:</b> Log management and security analytics platform.</li>
+      <li><b>AlienVault USM:</b> Unified security management solution with SIEM.</li>
+      <li><b>IBM QRadar:</b> Enterprise-level SIEM platform for threat detection.</li>
+    </ul>
+  </p>
+
+  <h5>6. Penetration Testing Tools</h5>
+  <p>
+    Tools used by ethical hackers to test and exploit vulnerabilities in systems.
+    <ul>
+      <li><b>Kali Linux:</b> Penetration testing OS with hundreds of security tools.</li>
+      <li><b>Metasploit:</b> Framework for developing and executing exploits.</li>
+      <li><b>OWASP ZAP:</b> Web application security scanner.</li>
+    </ul>
+  </p>
+
+  <h5>7. Password Cracking & Authentication Tools</h5>
+  <p>
+    Tools to test password strength and secure authentication mechanisms.
+    <ul>
+      <li><b>Hashcat:</b> Advanced password recovery and cracking tool.</li>
+      <li><b>John the Ripper:</b> Password security testing software.</li>
+      <li><b>Hydra:</b> Brute-force password cracking tool for network protocols.</li>
+    </ul>
+  </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Core Skills -->
+      <div id="core-skills" class="tab-content">
+        <h3>Core Skills</h3>
+        <ul>
+          <li>Knowledge of TCP/IP, Firewalls, VPNs, and IDS/IPS</li>
+          <li>Secure coding and vulnerability mitigation</li>
+          <li>Cryptography and secure data transmission</li>
+          <li>Penetration testing and ethical hacking</li>
+          <li>Incident response and digital forensics</li>
+          <li>Cloud security fundamentals (AWS/Azure/GCP)</li>
+          <li>Security monitoring and SIEM tools</li>
+          <li>Regulatory compliance (GDPR, HIPAA, ISO 27001)</li>
+          <li>Risk assessment and mitigation strategies</li>
+        </ul>
+      </div>
+
+      <!-- Career -->
+      <div id="career" class="tab-content">
+        <h3>Career Opportunities</h3>
+        <ul>
+          <li>Cybersecurity Analyst</li>
+          <li>Penetration Tester / Ethical Hacker</li>
+          <li>Security Engineer</li>
+          <li>Cloud Security Specialist</li>
+          <li>Incident Response Specialist</li>
+          <li>Security Consultant / Auditor</li>
+        </ul>
+
+        <h3>Internship Opportunities</h3>
+        <ul>
+          <li>Cybersecurity Internship at IT companies</li>
+          <li>Network & Application Security Internship</li>
+          <li>Penetration Testing / Ethical Hacking Internship</li>
+          <li>Cloud Security Internship</li>
+          <li>Internship at GSR Technologicals</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+</div>
